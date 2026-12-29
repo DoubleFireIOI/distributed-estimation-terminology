@@ -211,7 +211,7 @@
 | 202 | 隐私安全 | 安全多方计算 | secure multiparty computation | SMPC/MPC | 多个参与方在不暴露各自私有输入的情况下协同计算约定函数的密码学框架。 | 安全多方计算（Secure multi-party computation, MPC）。 | secure multi-party computation。 | MPC 在控制论文中不是模型预测控制（model predictive control）的缩写，需按上下文区分。 |
 | 203 | 隐私安全 | 混淆电路 | garbled circuit |  | 安全多方计算的经典实现方式之一，以加密电路形式让双方完成函数计算而不暴露输入。 | 混淆电路（Garbled circuit）。 | yao's garbled circuits。 | 不是电路硬件混淆或控制中的网络拓扑混淆。 |
 | 204 | 密码学 | 离散对数问题 | discrete logarithm problem | DLP | ElGamal 等公钥密码体制安全性所依赖的困难问题。 | 椭圆曲线密码机制；discrete logarithm。 | elliptic-curve discrete logarithm problem (ECDLP) 若明确在椭圆曲线群上。 | 不能把 ElGamal 的安全性仅描述为“大数分解”；后者对应 RSA 类体制。 |
-| 205 | 密码学 | 椭圆曲线 ElGamal 加密 | elliptic-curve ElGamal encryption |  | 在椭圆曲线群上实现的 ElGamal 公钥加密/同态方案；赵中原等论文将其与分布式次梯度和数字签名结合。 | 基于椭圆曲线 ELGamal 的隐私保护分布式优化算法；elliptic curve ElGamal。 | ECC-based ElGamal scheme。 | 中文题名中的 ELGamal 为全大写排版，英文规范写法通常为 ElGamal。 |
+| 205 | 密码学 | 椭圆曲线 ElGamal 加密 | elliptic-curve ElGamal encryption |  | 在椭圆曲线群上实现的 ElGamal 公钥加密/同态方案；相关研究将其与分布式次梯度和数字签名结合。 | 基于椭圆曲线 ELGamal 的隐私保护分布式优化算法；elliptic curve ElGamal。 | ECC-based ElGamal scheme。 | 中文题名中的 ELGamal 为全大写排版，英文规范写法通常为 ElGamal。 |
 | 206 | 密码学 | 数字签名 | digital signature |  | 用于验证消息来源、完整性和抗篡改的密码学机制。 | ELGamal 同态加密和数字签名。 | cryptographic signature。 | 加密提供保密性，签名提供认证和不可否认性，二者不能互相替代。 |
 | 207 | 密码学 | 模运算；模数 | modular arithmetic; modulus |  | Paillier/ElGamal 等体制中密文生成、编码、乘法同态和解密所依赖的整数模运算。 | modular operations；modulus n；ciphertext modulo n^2。 | modulo operation 指取模操作。 | 固定偏移平移和量化编码受明文模数限制，可能发生溢出/回绕，不能按实数域无限平移处理。 |
 | 208 | 隐私机制 | 量化误差 | quantization error |  | 连续数值编码、定点化或有限比特量化后产生的近似误差。 | quantization error；quantized communication。 | rounding error 指舍入误差，是量化误差的一种来源。 | 密码方案中的整数编码误差与通信量化误差都可能影响估计精度，但发生环节不同。 |

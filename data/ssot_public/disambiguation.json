@@ -1,0 +1,188 @@
+[
+  {
+    "group_id": "DIS-0001",
+    "concept_ids": [
+      "TERM-0104",
+      "TERM-0105"
+    ],
+    "术语组": "privacy preservation / privacy protection / privacy-preserving",
+    "推荐区分": "方法名用 privacy-preserving；名词目标优先 privacy preservation；privacy protection 可用于一般表述。",
+    "project_scope": "global"
+  },
+  {
+    "group_id": "DIS-0002",
+    "concept_ids": [
+      "TERM-0092",
+      "TERM-0093"
+    ],
+    "术语组": "stealthy attack / covert attack",
+    "推荐区分": "stealthy 泛指规避检测；covert 在 CPS 控制理论中常指利用系统动态或零动态形成的隐蔽攻击。",
+    "project_scope": "global"
+  },
+  {
+    "group_id": "DIS-0003",
+    "concept_ids": [
+      "TERM-0065",
+      "TERM-0067"
+    ],
+    "术语组": "packet dropout / packet loss / missing measurement",
+    "推荐区分": "dropout/loss 指网络丢包；missing measurement 指量测缺失，原因可包括丢包、传感器失效、调度和未采样。",
+    "project_scope": "global"
+  },
+  {
+    "group_id": "DIS-0004",
+    "concept_ids": [
+      "TERM-0063",
+      "TERM-0068"
+    ],
+    "术语组": "measurement delay / observation lag",
+    "推荐区分": "measurement delay 指量测延迟到达；lag 常指动态滞后。",
+    "project_scope": "global"
+  },
+  {
+    "group_id": "DIS-0005",
+    "concept_ids": [
+      "TERM-0077",
+      "TERM-0078",
+      "TERM-0079",
+      "TERM-0080"
+    ],
+    "术语组": "correlated / cross-correlated / autocorrelated / synchronously correlated",
+    "推荐区分": "分别为相关、互相关、自相关和同期相关；synchronously correlated 指同一时刻相关，不是时钟同步。",
+    "project_scope": "global"
+  },
+  {
+    "group_id": "DIS-0006",
+    "concept_ids": [
+      "TERM-0021",
+      "TERM-0022",
+      "TERM-0024"
+    ],
+    "术语组": "CI / SCI / matrix-weighted fusion",
+    "推荐区分": "CI 面向未知互协方差的一致性融合；SCI 是序贯实现；矩阵加权通常需要已知/估计互协方差。",
+    "project_scope": "global"
+  },
+  {
+    "group_id": "DIS-0007",
+    "concept_ids": [
+      "TERM-0033",
+      "TERM-0034",
+      "TERM-0035"
+    ],
+    "术语组": "UKF / CKF / UIF",
+    "推荐区分": "UKF 为无迹卡尔曼；CKF 为容积卡尔曼；UIF 为无迹信息滤波。",
+    "project_scope": "global"
+  },
+  {
+    "group_id": "DIS-0008",
+    "concept_ids": [
+      "TERM-0122",
+      "TERM-0127",
+      "TERM-0130"
+    ],
+    "术语组": "differential privacy noise / random offset / artificial noise",
+    "推荐区分": "DP 噪声有隐私预算和机制；随机偏移是掩码/编码平移；人工噪声用于降低窃听推断质量。",
+    "project_scope": "global"
+  },
+  {
+    "group_id": "DIS-0009",
+    "concept_ids": [
+      "TERM-0109",
+      "TERM-0111",
+      "TERM-0113"
+    ],
+    "术语组": "partially / semi / somewhat homomorphic encryption",
+    "推荐区分": "PHE 指仅支持一种有限同态运算；semi-HE 可见于控制论文但含义不稳定；SHE 指有限深度同态。",
+    "project_scope": "global"
+  },
+  {
+    "group_id": "DIS-0010",
+    "concept_ids": [
+      "TERM-0134",
+      "TERM-0135",
+      "TERM-0149",
+      "TERM-0269",
+      "TERM-0268"
+    ],
+    "术语组": "consensus / consistency",
+    "推荐区分": "consensus 指节点趋同，一致估计按02.0466指统计极限。另需区分滤波估计一致性，CI 按原文检验矩阵覆盖，三者分别建档。",
+    "project_scope": "global"
+  },
+  {
+    "group_id": "DIS-0011",
+    "concept_ids": [
+      "TERM-0144",
+      "TERM-0141"
+    ],
+    "术语组": "accuracy / precision",
+    "推荐区分": "accuracy 为准确度，precision 为精密度。",
+    "project_scope": "global"
+  },
+  {
+    "group_id": "DIS-0012",
+    "concept_ids": [
+      "TERM-0053",
+      "TERM-0054"
+    ],
+    "术语组": "communication rate / transmission rate",
+    "推荐区分": "communication rate 在本库是通信次数占比；transmission rate 可指比特率、传输成功率或发送速率。",
+    "project_scope": "global"
+  },
+  {
+    "group_id": "DIS-0013",
+    "concept_ids": [
+      "TERM-0011",
+      "TERM-0202",
+      "TERM-0204"
+    ],
+    "术语组": "状态估计 状态估计值 状态估计器",
+    "推荐区分": "分别指过程、结果和映射。",
+    "project_scope": "global"
+  },
+  {
+    "group_id": "DIS-0014",
+    "concept_ids": [
+      "TERM-0194",
+      "TERM-0247",
+      "TERM-0040",
+      "TERM-0140",
+      "TERM-0141"
+    ],
+    "术语组": "估计误差 预测误差 估计误差协方差 均方误差 均方根误差",
+    "推荐区分": "区分信息集、中心化二阶矩、平方范数期望及其平方根。",
+    "project_scope": "global"
+  },
+  {
+    "group_id": "DIS-0015",
+    "concept_ids": [
+      "TERM-0265",
+      "TERM-0166"
+    ],
+    "术语组": "一致可观测性 集体一致均匀可观性",
+    "推荐区分": "前者强调对起始时刻一致，后者还需明确联合量测集合。",
+    "project_scope": "global"
+  },
+  {
+    "group_id": "DIS-0016",
+    "concept_ids": [
+      "TERM-0197",
+      "TERM-0203",
+      "TERM-0147",
+      "TERM-0148"
+    ],
+    "术语组": "上界 下界 一致有界 收敛性",
+    "推荐区分": "界的存在不能推出极限存在。",
+    "project_scope": "global"
+  },
+  {
+    "group_id": "DIS-0017",
+    "concept_ids": [
+      "TERM-0221",
+      "TERM-0188",
+      "TERM-0163"
+    ],
+    "术语组": "量化 量化误差 量化通信",
+    "推荐区分": "区分映射、误差与通信机制。",
+    "project_scope": "global"
+  }
+]

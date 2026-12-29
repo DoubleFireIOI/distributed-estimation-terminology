@@ -1,0 +1,1366 @@
+{
+  "rules": [
+    {
+      "rule_id": "RULE-0047",
+      "lang": "en",
+      "pattern": "observation lag",
+      "bad_example": "observation lag",
+      "preferred_replacement": "measurement delay",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "v2 风险提示，按定义复核。替换为迁移建议，禁止自动替换。"
+    },
+    {
+      "rule_id": "RULE-0048",
+      "lang": "en",
+      "pattern": "(?i)\\bsynchronous correlated\\b",
+      "bad_example": "synchronous correlated",
+      "preferred_replacement": "synchronously correlated",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "v2 风险提示，按定义复核。替换为迁移建议，禁止自动替换。"
+    },
+    {
+      "rule_id": "RULE-0049",
+      "lang": "en",
+      "pattern": "random event-triggered mechanism",
+      "bad_example": "random event-triggered mechanism",
+      "preferred_replacement": "stochastic event-triggered mechanism",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "v2 风险提示，按定义复核。替换为迁移建议，禁止自动替换。"
+    },
+    {
+      "rule_id": "RULE-0050",
+      "lang": "en",
+      "pattern": "communication ratio",
+      "bad_example": "communication ratio",
+      "preferred_replacement": "communication rate",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "v2 风险提示，按定义复核。替换为迁移建议，禁止自动替换。"
+    },
+    {
+      "rule_id": "RULE-0051",
+      "lang": "en",
+      "pattern": "fake data injection",
+      "bad_example": "fake data injection",
+      "preferred_replacement": "false data injection",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "v2 风险提示，按定义复核。替换为迁移建议，禁止自动替换。"
+    },
+    {
+      "rule_id": "RULE-0052",
+      "lang": "en",
+      "pattern": "volume kalman",
+      "bad_example": "volume kalman",
+      "preferred_replacement": "cubature Kalman",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "v2 风险提示，按定义复核。替换为迁移建议，禁止自动替换。"
+    },
+    {
+      "rule_id": "RULE-0053",
+      "lang": "en",
+      "pattern": "traceless kalman",
+      "bad_example": "traceless kalman",
+      "preferred_replacement": "unscented Kalman",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "v2 风险提示，按定义复核。替换为迁移建议，禁止自动替换。"
+    },
+    {
+      "rule_id": "RULE-0054",
+      "lang": "en",
+      "pattern": "(?i)(?<!sensor )(?<!within the )(?<!whole )\\bnetwork system\\b",
+      "bad_example": "network system",
+      "preferred_replacement": "networked system",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "v2 风险提示，按定义复核。替换为迁移建议，禁止自动替换。"
+    },
+    {
+      "rule_id": "RULE-0055",
+      "lang": "en",
+      "pattern": "(?i)(?<!issue of )(?<!enhance the )\\bprivacy protection of\\b",
+      "bad_example": "privacy protection of",
+      "preferred_replacement": "privacy preservation",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "v2 风险提示，按定义复核。替换为迁移建议，禁止自动替换。"
+    },
+    {
+      "rule_id": "RULE-0056",
+      "lang": "en",
+      "pattern": "half homomorphic",
+      "bad_example": "half homomorphic",
+      "preferred_replacement": "partially homomorphic encryption",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "v2 风险提示，按定义复核。替换为迁移建议，禁止自动替换。"
+    },
+    {
+      "rule_id": "RULE-0057",
+      "lang": "en",
+      "pattern": "(?i)\\bsecret key (?:for|of) (?:the )?paillier\\b",
+      "bad_example": "secret key for paillier",
+      "preferred_replacement": "Paillier private key",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "v2 风险提示，按定义复核。替换为迁移建议，禁止自动替换。"
+    },
+    {
+      "rule_id": "RULE-0058",
+      "lang": "en",
+      "pattern": "mean convergence",
+      "bad_example": "mean convergence",
+      "preferred_replacement": "convergence in the mean",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "v2 风险提示，按定义复核。替换为迁移建议，禁止自动替换。"
+    },
+    {
+      "rule_id": "RULE-0059",
+      "lang": "en",
+      "pattern": "trigger gap",
+      "bad_example": "trigger gap",
+      "preferred_replacement": "inter-event interval",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "v2 风险提示，按定义复核。替换为迁移建议，禁止自动替换。"
+    },
+    {
+      "rule_id": "RULE-0060",
+      "lang": "en",
+      "pattern": "weak measurement",
+      "bad_example": "weak measurement",
+      "preferred_replacement": "fading measurement",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "v2 风险提示，按定义复核。替换为迁移建议，禁止自动替换。"
+    },
+    {
+      "rule_id": "RULE-0061",
+      "lang": "en",
+      "pattern": "(?i)\\baiming\\s+at\\s+the\\s+problem\\s+of\\b",
+      "bad_example": "aiming at the problem of",
+      "preferred_replacement": "We address",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "句首先点明研究对象。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0062",
+      "lang": "en",
+      "pattern": "(?i)\\bin\\s+this\\s+paper,\\s+we\\s+mainly\\s+study\\b",
+      "bad_example": "in this paper, we mainly study",
+      "preferred_replacement": "We study",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "没有主次对照时删去空泛限定。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0063",
+      "lang": "en",
+      "pattern": "(?i)\\bobey\\s+a\\s+Gaussian\\s+distribution\\b",
+      "bad_example": "obey a Gaussian distribution",
+      "preferred_replacement": "follow a Gaussian distribution",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "随机变量可直接写成高斯变量。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0064",
+      "lang": "en",
+      "pattern": "(?i)\\bin\\s+mean\\s+square\\s+meaning\\b",
+      "bad_example": "in mean square meaning",
+      "preferred_replacement": "in the mean-square sense",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "注明均方意义及具体性质。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0065",
+      "lang": "en",
+      "pattern": "(?i)\\baccording\\s+to\\s+the\\s+simulation\\s+results\\s+we\\s+can\\s+know\\b",
+      "bad_example": "according to the simulation results we can know",
+      "preferred_replacement": "The simulations indicate",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "直接陈述数值观察。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0066",
+      "lang": "en",
+      "pattern": "(?i)\\bmake\\s+a\\s+research\\s+on\\b",
+      "bad_example": "make a research on",
+      "preferred_replacement": "investigate",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "用研究动作作谓语。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0067",
+      "lang": "en",
+      "pattern": "(?i)\\bdo\\s+a\\s+simulation\\s+experiment\\s+to\\s+verify\\b",
+      "bad_example": "do a simulation experiment to verify",
+      "preferred_replacement": "simulate the system to assess",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "仿真只支持给定设置。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0068",
+      "lang": "en",
+      "pattern": "(?i)\\bcan\\s+well\\s+solve\\s+the\\s+problem\\s+of\\b",
+      "bad_example": "can well solve the problem of",
+      "preferred_replacement": "addresses",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "保留具体指标，删除无依据的程度词。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0069",
+      "lang": "en",
+      "pattern": "(?i)\\bunder\\s+the\\s+premise\\s+that\\b",
+      "bad_example": "under the premise that",
+      "preferred_replacement": "provided that",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "引入充分条件时可简化。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0070",
+      "lang": "en",
+      "pattern": "(?i)\\bthe\\s+proposed\\s+algorithm\\s+in\\s+this\\s+paper\\b",
+      "bad_example": "the proposed algorithm in this paper",
+      "preferred_replacement": "the proposed algorithm",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "去除重复指代。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0071",
+      "lang": "en",
+      "pattern": "(?i)\\bwe\\s+can\\s+get\\s+the\\s+following\\s+conclusion\\s+that\\b",
+      "bad_example": "we can get the following conclusion that",
+      "preferred_replacement": "we conclude that",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "推论需注明依据。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0072",
+      "lang": "en",
+      "pattern": "(?i)\\bthe\\s+simulation\\s+results\\s+prove\\s+that\\b",
+      "bad_example": "the simulation results prove that",
+      "preferred_replacement": "the simulation results indicate that",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "数值现象不构成一般证明。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0073",
+      "lang": "en",
+      "pattern": "(?i)\\bthe\\s+error\\s+is\\s+convergence\\b",
+      "bad_example": "the error is convergence",
+      "preferred_replacement": "the error converges",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "仅在有收敛依据时使用。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0074",
+      "lang": "en",
+      "pattern": "(?i)\\bthe\\s+covariance\\s+is\\s+positive\\s+defined\\b",
+      "bad_example": "the covariance is positive defined",
+      "preferred_replacement": "the covariance is positive definite",
+      "category": "calque",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "先核对正定与半正定。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0075",
+      "lang": "en",
+      "pattern": "(?i)\\bit\\s+is\\s+worth\\s+noting\\s+that\\b(?=[^。\\n]{0,450}\\bit\\s+is\\s+worth\\s+noting\\s+that\\b)",
+      "bad_example": "it is worth noting that ... it is worth noting that",
+      "preferred_replacement": "state the observation directly",
+      "category": "ai_cliche",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "同一段落重复时精简，保留必要例外。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0076",
+      "lang": "en",
+      "pattern": "(?i)\\bdramatically\\s+improves\\s+performance\\b(?![^.!?\\n]{0,70}\\d)",
+      "bad_example": "dramatically improves performance",
+      "preferred_replacement": "report the metric and change",
+      "category": "ai_cliche",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "检查相邻数值和基准。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0077",
+      "lang": "en",
+      "pattern": "(?i)\\bremarkably\\s+improves\\s+performance\\b(?![^.!?\\n]{0,70}\\d)",
+      "bad_example": "remarkably improves performance",
+      "preferred_replacement": "specify the observed gain",
+      "category": "ai_cliche",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "缺少比较量时删除程度副词。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0078",
+      "lang": "en",
+      "pattern": "(?i)\\bsignificantly\\s+improves\\s+performance\\b(?![^.!?\\n]{0,70}\\d)",
+      "bad_example": "significantly improves performance",
+      "preferred_replacement": "report the effect size",
+      "category": "ai_cliche",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "区分统计显著性和数值差异。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0079",
+      "lang": "zh",
+      "pattern": "值得注意的是(?=[^。\\n]{0,450}值得注意的是)",
+      "bad_example": "值得注意的是 ... 值得注意的是",
+      "preferred_replacement": "直接说明例外条件",
+      "category": "ai_cliche",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "只提示近距离重复。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0080",
+      "lang": "zh",
+      "pattern": "众所周知",
+      "bad_example": "众所周知",
+      "preferred_replacement": "给出依据或引文",
+      "category": "ai_cliche",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "避免以共识代替论据。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0081",
+      "lang": "zh",
+      "pattern": "总而言之",
+      "bad_example": "总而言之",
+      "preferred_replacement": "概括具体结果",
+      "category": "ai_cliche",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "若已有小结可删除。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0082",
+      "lang": "zh",
+      "pattern": "具有十分重要的理论意义和实际应用价值",
+      "bad_example": "具有十分重要的理论意义和实际应用价值",
+      "preferred_replacement": "说明解决的具体问题",
+      "category": "ai_cliche",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "避免无证据的评价。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0083",
+      "lang": "zh",
+      "pattern": "(?<!图中)(?<!\\) )(?<!）)不难看出",
+      "bad_example": "不难看出",
+      "preferred_replacement": "给出推导依据",
+      "category": "ai_cliche",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "关键步骤应明确所用关系。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0084",
+      "lang": "zh",
+      "pattern": "毋庸置疑",
+      "bad_example": "毋庸置疑",
+      "preferred_replacement": "列明条件",
+      "category": "ai_cliche",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "语气不能替代理由。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0085",
+      "lang": "en",
+      "pattern": "(?i)\\buniformly\\s+bounded\\s+and\\s+hence\\s+asymptotically\\s+stable\\b",
+      "bad_example": "uniformly bounded and hence asymptotically stable",
+      "preferred_replacement": "uniformly bounded",
+      "category": "math_boundary",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "仅有一致有界不能推出渐近稳定。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0086",
+      "lang": "zh",
+      "pattern": "一致有界因而渐近稳定",
+      "bad_example": "一致有界因而渐近稳定",
+      "preferred_replacement": "一致有界",
+      "category": "math_boundary",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "渐近稳定需要独立论证。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0087",
+      "lang": "zh",
+      "pattern": "未触发即丢包",
+      "bad_example": "未触发即丢包",
+      "preferred_replacement": "未触发时不发送",
+      "category": "math_boundary",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "丢包以已发送为前提。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0088",
+      "lang": "zh",
+      "pattern": "不相关即相互独立",
+      "bad_example": "不相关即相互独立",
+      "preferred_replacement": "不相关",
+      "category": "math_boundary",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "核实联合高斯等附加条件。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0089",
+      "lang": "zh",
+      "pattern": "可检测性等同于可观测性",
+      "bad_example": "可检测性等同于可观测性",
+      "preferred_replacement": "按原假设分别表述",
+      "category": "math_boundary",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "两种性质一般不等价。 仅提示，按上下文复核。"
+    },
+    {
+      "rule_id": "RULE-0090",
+      "lang": "zh",
+      "pattern": "均方有界即几乎必然有界",
+      "bad_example": "均方有界即几乎必然有界",
+      "preferred_replacement": "均方有界",
+      "category": "math_boundary",
+      "project_scope": "global",
+      "evidence_tier": "T4_Candidate",
+      "reason": "不能直接推出样本路径有界。 仅提示，按上下文复核。"
+    }
+  ],
+  "terms": [
+    {
+      "concept_id": "TERM-0001",
+      "zh_preferred": "无线传感器网络",
+      "en_preferred": "wireless sensor network(s)",
+      "abbr": "WSN(s)",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0002",
+      "zh_preferred": "信息物理系统",
+      "en_preferred": "cyber-physical system(s)",
+      "abbr": "CPS",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0004",
+      "zh_preferred": "多智能体系统",
+      "en_preferred": "multi-agent system(s)",
+      "abbr": "MAS",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0008",
+      "zh_preferred": "邻居节点",
+      "en_preferred": "neighboring node(s)",
+      "abbr": "",
+      "zh_admitted": [
+        "邻域节点"
+      ],
+      "en_admitted": [
+        "neighbor node(s)"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0012",
+      "zh_preferred": "分布式状态估计",
+      "en_preferred": "distributed state estimation",
+      "abbr": "DSE",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0016",
+      "zh_preferred": "融合中心",
+      "en_preferred": "fusion center",
+      "abbr": "FC",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0017",
+      "zh_preferred": "局部估计",
+      "en_preferred": "local estimate(s)",
+      "abbr": "",
+      "zh_admitted": [
+        "本地估计"
+      ],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0021",
+      "zh_preferred": "协方差交叉融合",
+      "en_preferred": "covariance intersection fusion",
+      "abbr": "CI",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0022",
+      "zh_preferred": "序贯协方差交叉",
+      "en_preferred": "sequential covariance intersection",
+      "abbr": "SCI",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0023",
+      "zh_preferred": "快速协方差交叉",
+      "en_preferred": "fast covariance intersection",
+      "abbr": "FCI",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0029",
+      "zh_preferred": "一致性滤波",
+      "en_preferred": "consensus filter(ing)",
+      "abbr": "",
+      "zh_admitted": [
+        "共识滤波"
+      ],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0031",
+      "zh_preferred": "卡尔曼滤波",
+      "en_preferred": "Kalman filtering",
+      "abbr": "KF",
+      "zh_admitted": [],
+      "en_admitted": [
+        "Kalman filter"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0032",
+      "zh_preferred": "扩展卡尔曼滤波",
+      "en_preferred": "extended Kalman filtering",
+      "abbr": "EKF",
+      "zh_admitted": [],
+      "en_admitted": [
+        "extended Kalman filter"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0033",
+      "zh_preferred": "无迹卡尔曼滤波",
+      "en_preferred": "unscented Kalman filtering",
+      "abbr": "UKF",
+      "zh_admitted": [],
+      "en_admitted": [
+        "unscented Kalman filter"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0034",
+      "zh_preferred": "容积卡尔曼滤波",
+      "en_preferred": "cubature Kalman filtering",
+      "abbr": "CKF",
+      "zh_admitted": [],
+      "en_admitted": [
+        "cubature Kalman filter"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0035",
+      "zh_preferred": "无迹信息滤波",
+      "en_preferred": "unscented information filter",
+      "abbr": "UIF",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0036",
+      "zh_preferred": "交互式多模型",
+      "en_preferred": "interacting multiple model",
+      "abbr": "IMM",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0037",
+      "zh_preferred": "变分贝叶斯",
+      "en_preferred": "variational Bayesian",
+      "abbr": "VB",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0042",
+      "zh_preferred": "事件触发机制",
+      "en_preferred": "event-triggering mechanism",
+      "abbr": "ETM",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0049",
+      "zh_preferred": "触发时刻",
+      "en_preferred": "triggering instant(s)",
+      "abbr": "",
+      "zh_admitted": [],
+      "en_admitted": [
+        "triggering time(s)"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0051",
+      "zh_preferred": "触发间隔",
+      "en_preferred": "inter-event time",
+      "abbr": "",
+      "zh_admitted": [],
+      "en_admitted": [
+        "inter-event interval"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0055",
+      "zh_preferred": "触发次数",
+      "en_preferred": "number of triggering events",
+      "abbr": "",
+      "zh_admitted": [],
+      "en_admitted": [
+        "triggering count"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0056",
+      "zh_preferred": "通信负担",
+      "en_preferred": "communication burden",
+      "abbr": "",
+      "zh_admitted": [
+        "通信负载"
+      ],
+      "en_admitted": [
+        "communication load"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0057",
+      "zh_preferred": "带宽受限",
+      "en_preferred": "bandwidth-limited",
+      "abbr": "",
+      "zh_admitted": [],
+      "en_admitted": [
+        "bandwidth-constrained"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0058",
+      "zh_preferred": "轮询通信协议",
+      "en_preferred": "Round-Robin protocol",
+      "abbr": "RR",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0060",
+      "zh_preferred": "网络诱导时延",
+      "en_preferred": "network-induced delay",
+      "abbr": "",
+      "zh_admitted": [
+        "网络诱导延迟"
+      ],
+      "en_admitted": [
+        "network-induced delays"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0061",
+      "zh_preferred": "随机时延",
+      "en_preferred": "random delay(s)",
+      "abbr": "",
+      "zh_admitted": [],
+      "en_admitted": [
+        "stochastic delay(s)"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0063",
+      "zh_preferred": "量测时延",
+      "en_preferred": "measurement delay(s)",
+      "abbr": "",
+      "zh_admitted": [
+        "量测滞后"
+      ],
+      "en_admitted": [
+        "delayed measurements",
+        "measurement delays"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0065",
+      "zh_preferred": "数据丢包",
+      "en_preferred": "packet dropout(s)",
+      "abbr": "",
+      "zh_admitted": [
+        "数据包丢失"
+      ],
+      "en_admitted": [
+        "packet loss"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0067",
+      "zh_preferred": "量测缺失",
+      "en_preferred": "missing measurements",
+      "abbr": "",
+      "zh_admitted": [
+        "丢失观测"
+      ],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0069",
+      "zh_preferred": "衰减量测",
+      "en_preferred": "fading measurements",
+      "abbr": "",
+      "zh_admitted": [
+        "衰减观测"
+      ],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0070",
+      "zh_preferred": "衰减观测率",
+      "en_preferred": "fading measurement rate(s)",
+      "abbr": "",
+      "zh_admitted": [
+        "衰减量测率"
+      ],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0075",
+      "zh_preferred": "量测噪声",
+      "en_preferred": "measurement noise",
+      "abbr": "",
+      "zh_admitted": [
+        "观测噪声"
+      ],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0079",
+      "zh_preferred": "自相关噪声",
+      "en_preferred": "autocorrelated noises",
+      "abbr": "",
+      "zh_admitted": [],
+      "en_admitted": [
+        "autocorrelated noise"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0086",
+      "zh_preferred": "网络攻击",
+      "en_preferred": "cyber attack(s)",
+      "abbr": "",
+      "zh_admitted": [],
+      "en_admitted": [
+        "cyber-attacks"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0087",
+      "zh_preferred": "拒绝服务攻击",
+      "en_preferred": "denial-of-service attack",
+      "abbr": "",
+      "zh_admitted": [],
+      "en_admitted": [
+        "DoS attack"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0088",
+      "zh_preferred": "干扰攻击",
+      "en_preferred": "jamming attack(s)",
+      "abbr": "",
+      "zh_admitted": [
+        "阻塞干扰"
+      ],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0090",
+      "zh_preferred": "虚假数据注入攻击",
+      "en_preferred": "false data injection attack",
+      "abbr": "FDI attack",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0092",
+      "zh_preferred": "隐蔽攻击",
+      "en_preferred": "stealthy attack(s)",
+      "abbr": "",
+      "zh_admitted": [
+        "隐秘攻击"
+      ],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0095",
+      "zh_preferred": "合谋攻击",
+      "en_preferred": "collusion attack(s)",
+      "abbr": "",
+      "zh_admitted": [
+        "共谋推断"
+      ],
+      "en_admitted": [
+        "colluding inference"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0097",
+      "zh_preferred": "弹性估计",
+      "en_preferred": "resilient estimation",
+      "abbr": "",
+      "zh_admitted": [
+        "韧性估计"
+      ],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0099",
+      "zh_preferred": "攻击估计",
+      "en_preferred": "attack estimation",
+      "abbr": "",
+      "zh_admitted": [
+        "攻击重构"
+      ],
+      "en_admitted": [
+        "attack reconstruction"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0102",
+      "zh_preferred": "误报率",
+      "en_preferred": "false alarm rate",
+      "abbr": "",
+      "zh_admitted": [
+        "虚警率"
+      ],
+      "en_admitted": [
+        "false positive rate"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0103",
+      "zh_preferred": "漏检率",
+      "en_preferred": "missed detection rate",
+      "abbr": "",
+      "zh_admitted": [],
+      "en_admitted": [
+        "false negative rate"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0106",
+      "zh_preferred": "隐私泄露",
+      "en_preferred": "privacy leakage",
+      "abbr": "",
+      "zh_admitted": [],
+      "en_admitted": [
+        "privacy disclosure"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0107",
+      "zh_preferred": "隐私—效用权衡",
+      "en_preferred": "privacy-utility trade-off",
+      "abbr": "",
+      "zh_admitted": [],
+      "en_admitted": [
+        "privacy-utility tradeoff"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0108",
+      "zh_preferred": "同态加密",
+      "en_preferred": "homomorphic encryption",
+      "abbr": "HE",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0109",
+      "zh_preferred": "部分同态加密",
+      "en_preferred": "partially homomorphic encryption",
+      "abbr": "PHE",
+      "zh_admitted": [
+        "半同态加密（控制文献用法）"
+      ],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0110",
+      "zh_preferred": "全同态加密",
+      "en_preferred": "fully homomorphic encryption",
+      "abbr": "FHE",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0112",
+      "zh_preferred": "乘法同态",
+      "en_preferred": "multiplicative homomorphism",
+      "abbr": "",
+      "zh_admitted": [],
+      "en_admitted": [
+        "multiplicative homomorphic"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0114",
+      "zh_preferred": "ElGamal 加密体制",
+      "en_preferred": "ElGamal cryptosystem",
+      "abbr": "",
+      "zh_admitted": [],
+      "en_admitted": [
+        "ElGamal encryption scheme"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0115",
+      "zh_preferred": "公钥",
+      "en_preferred": "public key",
+      "abbr": "",
+      "zh_admitted": [
+        "公开密钥"
+      ],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0116",
+      "zh_preferred": "私钥",
+      "en_preferred": "private key",
+      "abbr": "",
+      "zh_admitted": [
+        "解密密钥"
+      ],
+      "en_admitted": [
+        "decryption key"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0122",
+      "zh_preferred": "差分隐私",
+      "en_preferred": "differential privacy",
+      "abbr": "DP",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0123",
+      "zh_preferred": "隐私预算",
+      "en_preferred": "privacy budget",
+      "abbr": "ε (epsilon)",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0127",
+      "zh_preferred": "随机偏移量",
+      "en_preferred": "random offset",
+      "abbr": "",
+      "zh_admitted": [
+        "伪随机偏移"
+      ],
+      "en_admitted": [
+        "pseudo-random offset"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0128",
+      "zh_preferred": "随机扰动",
+      "en_preferred": "random perturbation",
+      "abbr": "",
+      "zh_admitted": [
+        "噪声注入"
+      ],
+      "en_admitted": [
+        "noise injection"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0129",
+      "zh_preferred": "状态分解",
+      "en_preferred": "state decomposition",
+      "abbr": "SD",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0132",
+      "zh_preferred": "联邦学习",
+      "en_preferred": "federated learning",
+      "abbr": "FL",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0137",
+      "zh_preferred": "经济调度",
+      "en_preferred": "economic dispatch",
+      "abbr": "ED",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0140",
+      "zh_preferred": "均方误差",
+      "en_preferred": "mean square error",
+      "abbr": "MSE",
+      "zh_admitted": [],
+      "en_admitted": [
+        "mean squared error"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0141",
+      "zh_preferred": "均方根误差",
+      "en_preferred": "root mean square error",
+      "abbr": "RMSE",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0142",
+      "zh_preferred": "平均均方根误差",
+      "en_preferred": "average root mean square error",
+      "abbr": "ARMSE",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0146",
+      "zh_preferred": "均方有界",
+      "en_preferred": "bounded in mean square",
+      "abbr": "",
+      "zh_admitted": [],
+      "en_admitted": [
+        "mean-square bounded"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0147",
+      "zh_preferred": "一致有界",
+      "en_preferred": "uniformly bounded",
+      "abbr": "",
+      "zh_admitted": [
+        "一致最终有界"
+      ],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0150",
+      "zh_preferred": "蒙特卡洛仿真",
+      "en_preferred": "Monte Carlo simulation",
+      "abbr": "",
+      "zh_admitted": [
+        "蒙特卡罗仿真"
+      ],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0151",
+      "zh_preferred": "计算负担",
+      "en_preferred": "computational burden",
+      "abbr": "",
+      "zh_admitted": [
+        "计算复杂度"
+      ],
+      "en_admitted": [
+        "computational complexity"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0152",
+      "zh_preferred": "线性矩阵不等式",
+      "en_preferred": "linear matrix inequality",
+      "abbr": "LMI",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0154",
+      "zh_preferred": "分布式卡尔曼滤波",
+      "en_preferred": "distributed Kalman filtering",
+      "abbr": "DKF",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0155",
+      "zh_preferred": "卡尔曼一致性滤波",
+      "en_preferred": "Kalman-consensus filter",
+      "abbr": "KCF",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0156",
+      "zh_preferred": "线性最小方差准则",
+      "en_preferred": "linear minimum variance criterion",
+      "abbr": "LMV",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0157",
+      "zh_preferred": "状态增广",
+      "en_preferred": "state augmentation",
+      "abbr": "",
+      "zh_admitted": [
+        "增广状态方法"
+      ],
+      "en_admitted": [
+        "augmented-state approach"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0159",
+      "zh_preferred": "互协方差",
+      "en_preferred": "cross-covariance",
+      "abbr": "",
+      "zh_admitted": [
+        "交叉协方差"
+      ],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0160",
+      "zh_preferred": "H∞滤波",
+      "en_preferred": "H-infinity filtering",
+      "abbr": "H∞ filtering",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0161",
+      "zh_preferred": "滚动时域估计",
+      "en_preferred": "moving horizon estimation",
+      "abbr": "MHE",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0175",
+      "zh_preferred": "采样周期",
+      "en_preferred": "sampling period",
+      "abbr": "",
+      "zh_admitted": [],
+      "en_admitted": [
+        "sampling interval"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0180",
+      "zh_preferred": "信干噪比",
+      "en_preferred": "signal-to-interference-plus-noise ratio",
+      "abbr": "SINR",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0182",
+      "zh_preferred": "安全多方计算",
+      "en_preferred": "secure multiparty computation",
+      "abbr": "SMPC/MPC",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0184",
+      "zh_preferred": "离散对数问题",
+      "en_preferred": "discrete logarithm problem",
+      "abbr": "DLP",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0187",
+      "zh_preferred": "模运算",
+      "en_preferred": "modular arithmetic",
+      "abbr": "",
+      "zh_admitted": [
+        "模数"
+      ],
+      "en_admitted": [
+        "modulus"
+      ],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0193",
+      "zh_preferred": "动态遗憾",
+      "en_preferred": "dynamic regret",
+      "abbr": "",
+      "zh_admitted": [
+        "动态后悔值"
+      ],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0213",
+      "zh_preferred": "最小均方误差",
+      "en_preferred": "minimum mean square error",
+      "abbr": "MMSE",
+      "zh_admitted": [],
+      "en_admitted": [],
+      "project_scope": "global"
+    },
+    {
+      "concept_id": "TERM-0267",
+      "zh_preferred": "离群值",
+      "en_preferred": "outlier",
+      "abbr": "",
+      "zh_admitted": [
+        "异常值"
+      ],
+      "en_admitted": [],
+      "project_scope": "global"
+    }
+  ]
+}

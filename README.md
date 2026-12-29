@@ -1,36 +1,27 @@
 # Distributed Estimation Terminology
 
-面向**分布式状态估计、事件触发通信、网络化估计、安全估计与隐私保护估计**方向的中英对照学术术语库。
+面向分布式状态估计、事件触发通信、网络化估计、安全估计与隐私保护估计的中英学术术语库。
 
-- 术语规模：213 条
-- 版本：v2 公开版
-- 整理日期：2026-12-28
+## v3 公开版
 
-## 文件说明
+- [Markdown 全表](data/distributed-estimation-terminology-v3.md) 与 [Excel 工作簿](data/distributed-estimation-terminology-v3.xlsx) 收录 269 条术语、98 条搭配、105 条七语步句式、44 条通用反直译规则和 17 组易混辨析。
+- [句式库](data/phrasebank-v3.md) · [写后规则](data/anti-calque-rules-v3.json) · [结构化数据](data/ssot_public/)
+- v2 兼容归档保留原链接，作者信息已匿名化。[Markdown](data/distributed-estimation-terminology-v2.md) · [Excel](data/distributed-estimation-terminology-v2.xlsx)
 
-| 文件 | 说明 |
-|---|---|
-| [`data/distributed-estimation-terminology-v2.xlsx`](data/distributed-estimation-terminology-v2.xlsx) | Excel 工作簿，包含使用说明、中英术语库和重点易混辨析。 |
-| [`data/distributed-estimation-terminology-v2.md`](data/distributed-estimation-terminology-v2.md) | Markdown 表格版，便于在 GitHub 上直接检索和浏览。 |
+## 快速使用
 
-## 字段结构
+`data/ssot_public` 提供通用术语、搭配、句式、规则与辨析。辨析按关联术语筛选。
+reviewed 表示待补证。approved 表示通过词形或句式锚点核验，译文与变体仍需结合语境。方括号表示待填内容。
 
-1. 类别
-2. 中文推荐译法
-3. 英文标准表达
-4. 缩写
-5. 适用语境与简要释义
-6. 高频搭配/文献表达
-7. 备选译法及取舍说明
-8. 易混/误译标注
+使用 Python 3 在本目录运行
 
-## 使用注意
+```sh
+python scripts/query_terms.py --profile IEEE --move abstract --keywords "UKF,privacy-preserving" --max-tokens 600
+python scripts/query_terms.py --profile AAS --move proof --draft section.tex --format json
+python scripts/qa_manuscript.py --input paper.docx --profile global --format compact
+```
 
-- 术语译法结合分布式估计、网络化控制系统、安全状态估计和隐私保护估计领域的常见英文表达整理。
-- 涉及具体符号、噪声假设、触发条件、加密协议参数和误差界时，应以原始研究文献的公式与上下文为准。
-- 本公开版不包含期刊论文 PDF、本地路径、来源清单或作者级溯源信息；完整研究版仅保留在本地工作资料中。
-- 本术语库用于学术阅读、论文写作和文献整理，不构成对原始文献结论的替代。
-
-## 检索建议
-
-在 GitHub 页面按 `Ctrl+F` / `⌘+F` 可直接检索中文术语、英文术语、缩写或高频搭配；也可以克隆仓库后检索 Markdown 文件。
+仅需 Python 3.10+ 标准库。请保留目录结构。global、CTA、AAS、IEEE 为写作偏好，非期刊官方要求。公开版只检查通用规则。
+支持 UTF-8 的 md、txt、tex 和 DOCX 正文、题注与表格。跳过 Word 公式，遇独立参考文献标题停止。按语言筛选规则和变体，缩写跨语言检查。
+卡片预算为估算值。语步可选 abstract、intro、model、theorem、proof、simulation、discussion。
+检查结果仅提示复核，不能自动判定数学含义或修改原稿。
