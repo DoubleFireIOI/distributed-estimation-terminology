@@ -184,5 +184,14 @@
     "术语组": "量化 量化误差 量化通信",
     "推荐区分": "区分映射、误差与通信机制。",
     "project_scope": "global"
+  },
+  {
+    "group_id": "DIS-0018",
+    "concept_ids": [
+      "TERM-0187"
+    ],
+    "术语组": "模数与模运算",
+    "推荐区分": "模数 modulus 是取模所用的数，模运算 modular arithmetic 涉及运算，取模操作可写 modulo operation。",
+    "project_scope": "global"
   }
 ]

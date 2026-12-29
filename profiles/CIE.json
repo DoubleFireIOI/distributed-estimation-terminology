@@ -1,0 +1,11 @@
+{
+  "language": "both",
+  "guide": "中英文摘要的缩写与术语保持一致。",
+  "preferred": [
+    "状态估计",
+    "量测"
+  ],
+  "scopes": [
+    "global"
+  ]
+}

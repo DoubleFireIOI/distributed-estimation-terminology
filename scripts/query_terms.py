@@ -39,6 +39,8 @@ def card(args):
                 score = max(score, 100)
             elif v in config["preferred"]:
                 score = max(score, 10)
+        if row["concept_id"]=="TERM-0187" and re.search(r"模数|\bmodulus\b",text,re.I):
+            score = 1000
         return score
 
     def select(name):
@@ -47,6 +49,8 @@ def card(args):
         return sorted(rows, key=lambda r:(rank(r),r["status"]=="approved"), reverse=True)
 
     def pair(r):
+        if r["concept_id"]=="TERM-0017" and config.get("policy",{}).get("估计","").startswith("本地"):
+            return "本地估计="+r["en_preferred"]
         return r["zh_preferred"]+"="+r["en_preferred"]
 
     terms = select("terms")
@@ -93,7 +97,27 @@ def main():
     p.add_argument("--draft",type=Path)
     p.add_argument("--max-tokens",type=int,default=600,help="Approximate token budget")
     p.add_argument("--format",choices=["prompt","json"],default="prompt")
-    print(card(p.parse_args()))
+    p.add_argument("--compare-profiles", nargs=2, choices=qa.PROFILES)
+    args=p.parse_args()
+    if not args.compare_profiles:
+        print(card(args))
+        return
+    a,b=args.compare_profiles
+    def policy(name):
+        cfg=qa.profile(name)
+        return {"写作":cfg["guide"], **cfg.get("policy",{})}
+    left,right=policy(a),policy(b)
+    diff={k:[left.get(k,"按原稿"),right.get(k,"按原稿")] for k in dict.fromkeys([*left,*right])
+          if left.get(k)!=right.get(k)}
+    if args.format=="json":
+        scopes=[qa.profile(name)["scopes"] for name in (a,b)]
+        changes=[[{"term":r["bad_example"],"check":r["preferred_replacement"]} for r in qa.records("anti_calque_rules")
+                  if r["project_scope"] in set(own)-set(other)] for own,other in (scopes,scopes[::-1])]
+        print(json.dumps(dict(profiles=[a,b],differences=diff,removed=changes[0],added=changes[1]),ensure_ascii=False))
+    else:
+        print(f"核对项 | {a} | {b}")
+        for key,values in diff.items():
+            print(" | ".join([key,*values]))
 
 
 if __name__ == "__main__":

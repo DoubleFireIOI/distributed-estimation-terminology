@@ -18,7 +18,7 @@
 |TERM-0005|智能电网|smart grid||[]|[]|global|系统场景|general|电力系统状态估计、虚假数据注入和 DoS 安全估计的典型应用场景。|approved|T1_TopJournal|
 |TERM-0006|微电网|microgrid(s)||[]|[]|global|系统场景|general|可并网或孤岛运行的小型电力系统；直流微电网状态估计常用。|approved|T1_TopJournal|
 |TERM-0007|直流微电网|DC microgrid(s)||[]|[]|global|系统场景|general|以直流母线和电力电子变换器为主的微电网，适合即插即用设备接入。|reviewed|T4_Candidate|
-|TERM-0008|邻居节点|neighboring node(s)||["邻域节点"]|["neighbor node(s)"]|global|系统场景|general|通信拓扑中与当前节点直接相连并可交换信息的节点。|approved|T1_TopJournal|
+|TERM-0008|邻居节点|neighboring node(s)||[]|[]|global|系统场景|general|通信拓扑中与当前节点直接相连并可交换信息的节点。|approved|T1_TopJournal|
 |TERM-0009|通信拓扑|communication topology||[]|[]|global|系统场景|general|节点间通信连接关系，通常用图、邻接矩阵或拉普拉斯矩阵描述。|approved|T1_TopJournal|
 |TERM-0010|切换拓扑|switching topology||[]|[]|global|系统场景|general|通信图随时间在多个拓扑间切换，常用马尔可夫链或切换信号建模。|approved|T1_TopJournal|
 |TERM-0011|状态估计|state estimation||[]|[]|global|估计融合|general|利用含噪量测和系统模型估计内部状态的过程。|approved|T1_TopJournal|
@@ -27,7 +27,7 @@
 |TERM-0014|分布式融合估计|distributed fusion estimation||[]|[]|global|估计融合|general|先形成局部估计，再通过融合准则综合多节点/多传感器信息。|approved|T1_TopJournal|
 |TERM-0015|集中式融合|centralized fusion||[]|[]|global|估计融合|general|所有原始量测送至融合中心统一处理，通常全局最优但通信和计算负担高。|approved|T1_TopJournal|
 |TERM-0016|融合中心|fusion center|FC|[]|[]|global|估计融合|general|集中式或分层融合结构中负责汇总信息的节点/计算单元。|approved|T1_TopJournal|
-|TERM-0017|局部估计|local estimate(s)||["本地估计"]|[]|global|估计融合|general|单个传感器或节点基于自身信息得到的状态估计。|approved|T1_TopJournal|
+|TERM-0017|局部估计|local estimate(s)||[]|[]|global|估计融合|general|单个传感器或节点基于自身信息得到的状态估计。|approved|T1_TopJournal|
 |TERM-0018|融合估计值|fused estimate(s)||[]|[]|global|估计融合|general|融合局部估计或量测后得到的最终状态估计。|approved|T1_TopJournal|
 |TERM-0019|序贯融合|sequential fusion||[]|[]|global|估计融合|general|按传感器到达顺序逐步融合，避免一次性处理高维量测或高维协方差。|approved|T1_TopJournal|
 |TERM-0020|分层序贯融合|hierarchical sequential fusion||[]|[]|global|估计融合|general|先在簇内/低层序贯融合，再向上层融合中心汇总的结构。|reviewed|T4_Candidate|
@@ -39,12 +39,12 @@
 |TERM-0026|标量加权|scalar weighting||[]|[]|global|估计融合|general|各局部估计采用标量权重融合，结构最简单但精度通常低于矩阵加权。|approved|T1_TopJournal|
 |TERM-0027|加权状态融合滤波器|weighted state fusion filter||[]|[]|global|估计融合|general|对状态估计（而非量测）按矩阵、对角阵或标量权重进行融合的滤波器。|approved|T1_TopJournal|
 |TERM-0028|最优线性递推融合估计|optimal linear recursive fusion estimation||[]|[]|global|估计融合|general|在给定噪声和时延/丢包模型下，以递推形式计算线性最小方差融合估计。|approved|T1_TopJournal|
-|TERM-0029|一致性滤波|consensus filter(ing)||["共识滤波"]|[]|global|估计融合|general|通过邻居间一致性迭代使各节点估计或信息矩阵趋同的分布式滤波方法。|approved|T1_TopJournal|
+|TERM-0029|一致性滤波|consensus filter(ing)||[]|[]|global|估计融合|general|通过邻居间一致性迭代使各节点估计或信息矩阵趋同的分布式滤波方法。|approved|T1_TopJournal|
 |TERM-0030|信息矩阵一致性|information matrix consensus||[]|[]|global|估计融合|general|对信息矩阵及其信息向量进行一致性迭代的分布式信息滤波形式。|approved|T1_TopJournal|
-|TERM-0031|卡尔曼滤波|Kalman filtering|KF|[]|["Kalman filter"]|global|估计融合|general|线性高斯系统中按预测—更新递推最小方差状态估计的经典方法。|approved|T1_TopJournal|
-|TERM-0032|扩展卡尔曼滤波|extended Kalman filtering|EKF|[]|["extended Kalman filter"]|global|估计融合|general|通过一阶 Taylor 线性化处理非线性状态和量测方程的卡尔曼滤波变体。|approved|T1_TopJournal|
-|TERM-0033|无迹卡尔曼滤波|unscented Kalman filtering|UKF|[]|["unscented Kalman filter"]|global|估计融合|general|利用 Sigma 点和无迹变换传播非线性均值、协方差的滤波方法。|approved|T1_TopJournal|
-|TERM-0034|容积卡尔曼滤波|cubature Kalman filtering|CKF|[]|["cubature Kalman filter"]|global|估计融合|general|基于球面—径向容积准则进行数值积分的非线性高斯滤波方法。|approved|T1_TopJournal|
+|TERM-0031|卡尔曼滤波|Kalman filtering|KF|[]|[]|global|估计融合|general|线性高斯系统中按预测—更新递推最小方差状态估计的经典方法。|approved|T1_TopJournal|
+|TERM-0032|扩展卡尔曼滤波|extended Kalman filtering|EKF|[]|[]|global|估计融合|general|通过一阶 Taylor 线性化处理非线性状态和量测方程的卡尔曼滤波变体。|approved|T1_TopJournal|
+|TERM-0033|无迹卡尔曼滤波|unscented Kalman filtering|UKF|[]|[]|global|估计融合|general|利用 Sigma 点和无迹变换传播非线性均值、协方差的滤波方法。|approved|T1_TopJournal|
+|TERM-0034|容积卡尔曼滤波|cubature Kalman filtering|CKF|[]|[]|global|估计融合|general|基于球面—径向容积准则进行数值积分的非线性高斯滤波方法。|approved|T1_TopJournal|
 |TERM-0035|无迹信息滤波|unscented information filter|UIF|[]|[]|global|估计融合|general|UKF 的信息形式，适合分布式信息矩阵累加与一致性融合。|approved|T1_TopJournal|
 |TERM-0036|交互式多模型|interacting multiple model|IMM|[]|[]|global|估计融合|general|用多个模型匹配不同运动/攻击模式，并通过模型概率交互混合的估计框架。|approved|T1_TopJournal|
 |TERM-0037|变分贝叶斯|variational Bayesian|VB|[]|[]|global|估计融合|general|用变分推断近似未知噪声方差、模型参数或后验分布的方法。|approved|T1_TopJournal|
@@ -59,74 +59,74 @@
 |TERM-0046|异步触发|asynchronous triggering||[]|[]|global|通信机制|general|不同节点/传感器按各自触发时刻或采样周期传输，不要求全局同步。|approved|T1_TopJournal|
 |TERM-0047|触发条件|triggering condition||[]|[]|global|通信机制|general|判断是否释放数据的不等式或概率规则。|approved|T1_TopJournal|
 |TERM-0048|触发阈值|triggering threshold||[]|[]|global|通信机制|general|触发条件中的阈值参数，可分为固定、相对、自适应或动态阈值。|approved|T1_TopJournal|
-|TERM-0049|触发时刻|triggering instant(s)||[]|["triggering time(s)"]|global|通信机制|general|触发条件满足并产生一次传输的离散时刻。|approved|T1_TopJournal|
+|TERM-0049|触发时刻|triggering instant(s)||[]|[]|global|通信机制|general|触发条件满足并产生一次传输的离散时刻。|approved|T1_TopJournal|
 |TERM-0050|释放时刻|release instant(s)||[]|[]|global|通信机制|general|触发后数据包被释放/发送的时刻；网络有时延时常与采样时刻区分。|approved|T1_TopJournal|
-|TERM-0051|触发间隔|inter-event time||[]|["inter-event interval"]|global|通信机制|general|相邻两次触发之间的时间长度；连续时间系统需排除无限密集触发。|approved|T1_TopJournal|
+|TERM-0051|触发间隔|inter-event time||[]|[]|global|通信机制|general|相邻两次触发之间的时间长度；连续时间系统需排除无限密集触发。|approved|T1_TopJournal|
 |TERM-0052|芝诺行为|Zeno behavior||[]|[]|global|通信机制|general|有限时间内发生无限次触发/更新的现象，事件触发设计需证明其不存在。|approved|T1_TopJournal|
 |TERM-0053|通信率|communication rate||[]|[]|global|通信机制|general|实际通信/触发次数占采样或总通信机会的比例，用于衡量通信资源节省。|approved|T1_TopJournal|
 |TERM-0054|平均通信率|average communication rate||[]|[]|global|通信机制|general|一段时间或多个节点上通信率的平均值。|approved|T1_TopJournal|
-|TERM-0055|触发次数|number of triggering events||[]|["triggering count"]|global|通信机制|general|仿真中事件被触发的总次数，常用于比较通信负担。|approved|T1_TopJournal|
-|TERM-0056|通信负担|communication burden||["通信负载"]|["communication load"]|global|通信机制|general|网络传输数据量、频率和带宽占用等资源压力。|approved|T1_TopJournal|
-|TERM-0057|带宽受限|bandwidth-limited||[]|["bandwidth-constrained"]|global|通信机制|general|通信信道容量或允许传输的节点数/包数受限。|approved|T1_TopJournal|
+|TERM-0055|触发次数|number of triggering events||[]|[]|global|通信机制|general|仿真中事件被触发的总次数，常用于比较通信负担。|approved|T1_TopJournal|
+|TERM-0056|通信负担|communication burden||[]|[]|global|通信机制|general|网络传输数据量、频率和带宽占用等资源压力。|approved|T1_TopJournal|
+|TERM-0057|带宽受限|bandwidth-limited||[]|[]|global|通信机制|general|通信信道容量或允许传输的节点数/包数受限。|approved|T1_TopJournal|
 |TERM-0058|轮询通信协议|Round-Robin protocol|RR|[]|[]|global|通信机制|general|按固定周期顺序授予各节点信道访问权的调度协议。|approved|T1_TopJournal|
 |TERM-0059|数据驱动传输策略|data-driven transmission strategy||[]|[]|global|通信机制|general|依据量测、估计误差或数据重要性决定是否/如何传输的策略。|approved|T1_TopJournal|
-|TERM-0060|网络诱导时延|network-induced delay||["网络诱导延迟"]|["network-induced delays"]|global|非理想条件|general|数据经网络传输产生的时延，可能随机、时变或受协议调度影响。|approved|T1_TopJournal|
-|TERM-0061|随机时延|random delay(s)||[]|["stochastic delay(s)"]|global|非理想条件|general|时延大小或是否发生由随机过程描述。|approved|T1_TopJournal|
+|TERM-0060|网络诱导时延|network-induced delay||["网络诱导延迟"]|[]|global|非理想条件|general|数据经网络传输产生的时延，可能随机、时变或受协议调度影响。|approved|T1_TopJournal|
+|TERM-0061|随机时延|random delay(s)||[]|[]|global|非理想条件|general|时延大小或是否发生由随机过程描述。|approved|T1_TopJournal|
 |TERM-0062|一步随机时延|one-step random delay||[]|[]|global|非理想条件|general|量测只可能延迟一个采样周期，常用伯努利变量建模。|reviewed|T4_Candidate|
-|TERM-0063|量测时延|measurement delay(s)||["量测滞后"]|["delayed measurements", "measurement delays"]|global|非理想条件|general|传感器量测到达估计器时晚于采样时刻；中文标题常写“观测滞后”。|approved|T1_TopJournal|
+|TERM-0063|量测时延|measurement delay(s)||[]|[]|global|非理想条件|general|传感器量测到达估计器时晚于采样时刻；中文标题常写“观测滞后”。|approved|T1_TopJournal|
 |TERM-0064|随机量测时滞和随机丢包|random measurement delays and packet dropouts||[]|[]|global|非理想条件|general|同一量测链路同时存在延迟和丢失，需统一建模并补偿。|approved|T1_TopJournal|
-|TERM-0065|数据丢包|packet dropout(s)||["数据包丢失"]|["packet loss"]|global|非理想条件|general|传输的数据包未成功到达接收端；估计文献常用伯努利序列描述。|approved|T1_TopJournal|
+|TERM-0065|数据丢包|packet dropout(s)||[]|[]|global|非理想条件|general|传输的数据包未成功到达接收端；估计文献常用伯努利序列描述。|approved|T1_TopJournal|
 |TERM-0066|丢包补偿|packet dropout compensation||[]|[]|global|非理想条件|general|用保持输入、预测值或补偿器填补丢失时刻的数据。|approved|T1_TopJournal|
-|TERM-0067|量测缺失|missing measurements||["丢失观测"]|[]|global|非理想条件|general|某时刻没有可用量测，可能源于丢包、传感器失效或调度未接通。|approved|T1_TopJournal|
+|TERM-0067|量测缺失|missing measurements||[]|[]|global|非理想条件|general|某时刻没有可用量测，可能源于丢包、传感器失效或调度未接通。|approved|T1_TopJournal|
 |TERM-0068|随机观测滞后和丢失|random observation delays and missing measurements||[]|[]|global|非理想条件|general|观测包随机延迟、重复或丢失的复合非理想量测模型。|approved|T1_TopJournal|
-|TERM-0069|衰减量测|fading measurements||["衰减观测"]|[]|global|非理想条件|general|接收量测幅值或可用性随随机系数衰减，常用于信道/传感器增益退化模型。|approved|T1_TopJournal|
-|TERM-0070|衰减观测率|fading measurement rate(s)||["衰减量测率"]|[]|global|非理想条件|general|描述衰减量测随机变量的均值、方差或衰减程度参数；中文论文题名中的“衰减观测率”对应此表达。|approved|T1_TopJournal|
+|TERM-0069|衰减量测|fading measurements||[]|[]|global|非理想条件|general|接收量测幅值或可用性随随机系数衰减，常用于信道/传感器增益退化模型。|approved|T1_TopJournal|
+|TERM-0070|衰减观测率|fading measurement rate(s)||[]|[]|global|非理想条件|general|描述衰减量测随机变量的均值、方差或衰减程度参数；中文论文题名中的“衰减观测率”对应此表达。|approved|T1_TopJournal|
 |TERM-0071|传感器增益退化|sensor gain degradation||[]|[]|global|非理想条件|general|传感器增益随时间或随机因素下降，导致量测幅值失真。|approved|T1_TopJournal|
 |TERM-0072|伯努利随机变量|Bernoulli random variable||[]|[]|global|非理想条件|general|取 0/1 的随机变量，用于建模丢包、时延、攻击发生或传输成功。|approved|T1_TopJournal|
 |TERM-0073|马尔可夫链|Markov chain||[]|[]|global|非理想条件|general|状态按马尔可夫转移概率切换的随机过程，用于拓扑、时延或攻击模式。|approved|T1_TopJournal|
 |TERM-0074|过程噪声|process noise||[]|[]|global|噪声建模|general|系统状态演化方程中的随机扰动。|approved|T1_TopJournal|
-|TERM-0075|量测噪声|measurement noise||["观测噪声"]|[]|global|噪声建模|general|传感器量测方程中的随机误差。|approved|T1_TopJournal|
+|TERM-0075|量测噪声|measurement noise||[]|[]|global|噪声建模|general|传感器量测方程中的随机误差。|approved|T1_TopJournal|
 |TERM-0076|零均值白噪声|zero-mean white noise||[]|[]|global|噪声建模|general|均值为零且不同时刻不相关的噪声序列。|approved|T1_TopJournal|
 |TERM-0077|相关噪声|correlated noises||[]|[]|global|噪声建模|general|过程噪声与量测噪声、不同传感器噪声或不同时刻噪声之间存在相关性。|approved|T1_TopJournal|
 |TERM-0078|互相关噪声|cross-correlated noises||[]|[]|global|噪声建模|general|同一时刻不同噪声源（如过程噪声与量测噪声、传感器间噪声）相关。|approved|T1_TopJournal|
-|TERM-0079|自相关噪声|autocorrelated noises||[]|["autocorrelated noise"]|global|噪声建模|general|同一噪声序列在不同时刻相关，也称时间相关噪声。|approved|T1_TopJournal|
+|TERM-0079|自相关噪声|autocorrelated noises||[]|[]|global|噪声建模|general|同一噪声序列在不同时刻相关，也称时间相关噪声。|approved|T1_TopJournal|
 |TERM-0080|同步相关噪声|synchronously correlated noises||[]|[]|global|噪声建模|general|同一采样时刻相关的过程与量测噪声；中文“同步相关”指同期相关。|approved|T1_TopJournal|
 |TERM-0081|乘性噪声|multiplicative noise||[]|[]|global|噪声建模|general|噪声以系数乘以状态/量测的方式进入方程，区别于直接相加的加性噪声。|approved|T1_TopJournal|
 |TERM-0082|加性噪声|additive noise||[]|[]|global|噪声建模|general|以相加方式进入状态或量测方程的噪声。|approved|T1_TopJournal|
 |TERM-0083|有色噪声|colored noise||[]|[]|global|噪声建模|general|时间相关、功率谱非平坦的噪声，常需增广状态或成形滤波器处理。|approved|T1_TopJournal|
 |TERM-0084|不确定噪声方差|uncertain noise variances||[]|[]|global|噪声建模|general|噪声协方差/方差未知、时变或仅知上下界，需鲁棒或自适应估计。|approved|T1_TopJournal|
 |TERM-0085|模型不确定性|model uncertainty||[]|[]|global|噪声建模|general|系统参数、矩阵或结构存在未知偏差。|approved|T1_TopJournal|
-|TERM-0086|网络攻击|cyber attack(s)||[]|["cyber-attacks"]|global|安全估计|general|作用于通信、计算或控制链路的恶意行为总称。|approved|T1_TopJournal|
-|TERM-0087|拒绝服务攻击|denial-of-service attack||[]|["DoS attack"]|global|安全估计|general|通过占用信道、阻断通信或耗尽资源使数据不可用的攻击。|approved|T1_TopJournal|
-|TERM-0088|干扰攻击|jamming attack(s)||["阻塞干扰"]|[]|global|安全估计|general|攻击者发射干扰信号降低信噪比或阻断无线接收。|approved|T1_TopJournal|
+|TERM-0086|网络攻击|cyber attack(s)||[]|[]|global|安全估计|general|作用于通信、计算或控制链路的恶意行为总称。|approved|T1_TopJournal|
+|TERM-0087|拒绝服务攻击|denial-of-service attack||[]|[]|global|安全估计|general|通过占用信道、阻断通信或耗尽资源使数据不可用的攻击。|approved|T1_TopJournal|
+|TERM-0088|干扰攻击|jamming attack(s)||[]|[]|global|安全估计|general|攻击者发射干扰信号降低信噪比或阻断无线接收。|approved|T1_TopJournal|
 |TERM-0089|欺骗攻击|deception attack(s)||[]|[]|global|安全估计|general|通过篡改数据、注入虚假信息或冒充身份破坏数据真实性的攻击类别。|approved|T1_TopJournal|
 |TERM-0090|虚假数据注入攻击|false data injection attack|FDI attack|[]|[]|global|安全估计|general|向量测、控制或通信数据中注入精心构造的虚假向量以误导估计。|approved|T1_TopJournal|
 |TERM-0091|重放攻击|replay attack(s)||[]|[]|global|安全估计|general|录制并延迟/重复发送合法数据以绕过检测或破坏系统状态。|approved|T1_TopJournal|
-|TERM-0092|隐蔽攻击|stealthy attack(s)||["隐秘攻击"]|[]|global|安全估计|general|强调攻击信号经过设计以躲避残差检测或降低被发现概率。|approved|T1_TopJournal|
+|TERM-0092|隐蔽攻击|stealthy attack(s)||[]|[]|global|安全估计|general|强调攻击信号经过设计以躲避残差检测或降低被发现概率。|approved|T1_TopJournal|
 |TERM-0093|隐蔽攻击（零动态/隐蔽通道类）|covert attack(s)||[]|[]|global|安全估计|general|在 CPS 控制理论中常指利用系统模型构造、对检测器近乎不可见的攻击。|approved|T1_TopJournal|
 |TERM-0094|窃听攻击|eavesdropping attack(s)||[]|[]|global|安全估计|general|被动截获通信数据并推断系统状态或隐私信息的攻击。|approved|T1_TopJournal|
-|TERM-0095|合谋攻击|collusion attack(s)||["共谋推断"]|["colluding inference"]|global|安全估计|general|多个恶意节点或窃听者共享信息、联合推断合法节点私有状态。|reviewed|T4_Candidate|
+|TERM-0095|合谋攻击|collusion attack(s)||[]|[]|global|安全估计|general|多个恶意节点或窃听者共享信息、联合推断合法节点私有状态。|reviewed|T4_Candidate|
 |TERM-0096|安全状态估计|secure state estimation||[]|[]|global|安全估计|general|在攻击、故障或恶意数据存在时仍获得可信状态估计。|approved|T1_TopJournal|
 |TERM-0097|弹性估计|resilient estimation||["韧性估计"]|[]|global|安全估计|general|在攻击、丢包或故障下保持性能并快速恢复的估计方法。|approved|T1_TopJournal|
 |TERM-0098|攻击检测|attack detection||[]|[]|global|安全估计|general|利用残差、检测器、机器学习或阈值判断攻击是否发生。|approved|T1_TopJournal|
-|TERM-0099|攻击估计|attack estimation||["攻击重构"]|["attack reconstruction"]|global|安全估计|general|估计或重建注入攻击信号的大小、位置或波形。|approved|T1_TopJournal|
+|TERM-0099|攻击估计|attack estimation||[]|[]|global|安全估计|general|估计或重建注入攻击信号的大小、位置或波形。|approved|T1_TopJournal|
 |TERM-0100|区间观测器|interval observer||[]|[]|global|安全估计|general|构造状态上下界区间的观测器，用于攻击检测、故障估计或鲁棒状态估计。|approved|T1_TopJournal|
 |TERM-0101|残差|residual(s)||[]|[]|global|安全估计|general|量测与模型预测之间用于故障/攻击检测的信号。|approved|T1_TopJournal|
-|TERM-0102|误报率|false alarm rate||["虚警率"]|["false positive rate"]|global|安全估计|general|无攻击/故障时检测器错误报警的概率。|approved|T1_TopJournal|
-|TERM-0103|漏检率|missed detection rate||[]|["false negative rate"]|global|安全估计|general|攻击已发生但检测器未报警的概率。|approved|T1_TopJournal|
+|TERM-0102|误报率|false alarm rate||[]|[]|global|安全估计|general|无攻击/故障时检测器错误报警的概率。|approved|T1_TopJournal|
+|TERM-0103|漏检率|missed detection rate||[]|[]|global|安全估计|general|攻击已发生但检测器未报警的概率。|approved|T1_TopJournal|
 |TERM-0104|隐私保护（形容词性）|privacy-preserving||[]|[]|global|隐私安全|general|方法、算法或协议在数据交互中防止私有信息泄露时的标准定语。|approved|T1_TopJournal|
 |TERM-0105|隐私保护（名词性）|privacy preservation||[]|[]|global|隐私安全|general|隐私不被未授权推断或获取这一目标/过程。|approved|T1_TopJournal|
-|TERM-0106|隐私泄露|privacy leakage||[]|["privacy disclosure"]|global|隐私安全|general|私有状态、梯度、量测或用户习惯被未授权推断。|approved|T1_TopJournal|
+|TERM-0106|隐私泄露|privacy leakage||[]|[]|global|隐私安全|general|私有状态、梯度、量测或用户习惯被未授权推断。|approved|T1_TopJournal|
 |TERM-0107|隐私—效用权衡|privacy-utility trade-off||[]|["privacy-utility tradeoff"]|global|隐私安全|general|隐私增强通常以估计精度、优化收敛性或数据可用性下降为代价。|reviewed|T4_Candidate|
 |TERM-0108|同态加密|homomorphic encryption|HE|[]|[]|global|密码学|general|允许在密文上执行特定代数运算、解密后得到对应明文运算结果的加密体制。|approved|T1_TopJournal|
-|TERM-0109|部分同态加密|partially homomorphic encryption|PHE|["半同态加密（控制文献用法）"]|[]|global|密码学|general|密码学严格分类中指仅支持加法或乘法一种同态运算且运算次数不受限的体制；中文控制论文常称“半同态加密”，英文原文可能写作 semi-homomorphic encryption。|reviewed|T4_Candidate|
+|TERM-0109|部分同态加密|partially homomorphic encryption|PHE|[]|[]|global|密码学|general|密码学严格分类中指仅支持加法或乘法一种同态运算且运算次数不受限的体制；中文控制论文常称“半同态加密”，英文原文可能写作 semi-homomorphic encryption。|reviewed|T4_Candidate|
 |TERM-0110|全同态加密|fully homomorphic encryption|FHE|[]|[]|global|密码学|general|支持密文域任意加法和乘法运算的加密体制；计算能力强但开销通常显著高于 PHE。|approved|T1_TopJournal|
 |TERM-0111|加法同态性|additive homomorphism||[]|[]|global|密码学|general|密文乘积/加法运算解密后对应明文加法，是安全 CI、求和与平均的关键性质。|approved|T1_TopJournal|
-|TERM-0112|乘法同态|multiplicative homomorphism||[]|["multiplicative homomorphic"]|global|密码学|general|支持密文乘法对应明文乘法的性质；ElGamal 类体制常具有乘法同态性。|approved|T1_TopJournal|
+|TERM-0112|乘法同态|multiplicative homomorphism||[]|[]|global|密码学|general|支持密文乘法对应明文乘法的性质；ElGamal 类体制常具有乘法同态性。|approved|T1_TopJournal|
 |TERM-0113|改进 Paillier 密码体制|modified Paillier cryptosystem||[]|[]|global|密码学|general|在标准 Paillier 加法同态公钥体制上改进编码、密钥或融合计算流程的方案。|approved|T1_TopJournal|
-|TERM-0114|ElGamal 加密体制|ElGamal cryptosystem||[]|["ElGamal encryption scheme"]|global|密码学|general|基于离散对数困难问题的公钥加密体制，可具有乘法同态性。|approved|T1_TopJournal|
+|TERM-0114|ElGamal 加密体制|ElGamal cryptosystem||[]|[]|global|密码学|general|基于离散对数困难问题的公钥加密体制，可具有乘法同态性。|approved|T1_TopJournal|
 |TERM-0115|公钥|public key||["公开密钥"]|[]|global|密码学|general|可公开分发、用于加密或验签的密钥。|approved|T1_TopJournal|
-|TERM-0116|私钥|private key||["解密密钥"]|["decryption key"]|global|密码学|general|由接收方秘密保存、用于解密或签名的密钥。|approved|T1_TopJournal|
+|TERM-0116|私钥|private key||[]|[]|global|密码学|general|由接收方秘密保存、用于解密或签名的密钥。|approved|T1_TopJournal|
 |TERM-0117|明文|plaintext||[]|[]|global|密码学|general|加密前的原始数据或编码后的数值消息。|approved|T1_TopJournal|
 |TERM-0118|密文|ciphertext||[]|[]|global|密码学|general|加密后传输或参与运算的数据。|approved|T1_TopJournal|
 |TERM-0119|加密—解密融合估计|encryption-decryption fusion estimation||[]|[]|global|密码学|general|发送端加密局部估计、在密文或解密后完成融合，以抵御窃听的估计框架。|reviewed|T4_Candidate|
@@ -137,8 +137,8 @@
 |TERM-0124|敏感度|sensitivity||[]|[]|global|隐私机制|general|相邻数据集变化引起查询函数输出的最大变化量，决定噪声尺度。|approved|T1_TopJournal|
 |TERM-0125|拉普拉斯机制|Laplace mechanism||[]|[]|global|隐私机制|general|对数值输出添加尺度与敏感度、隐私预算相关的 Laplace 噪声。|reviewed|T4_Candidate|
 |TERM-0126|高斯机制|Gaussian mechanism||[]|[]|global|隐私机制|general|添加高斯噪声以满足 (ε,δ)-差分隐私的机制。|approved|T1_TopJournal|
-|TERM-0127|随机偏移量|random offset||["伪随机偏移"]|["pseudo-random offset"]|global|隐私机制|general|叠加在真实状态上的偏移/掩码，用于隐藏初值，并通过算法设计消除其对最终结果的影响。|approved|T1_TopJournal|
-|TERM-0128|随机扰动|random perturbation||["噪声注入"]|["noise injection"]|global|隐私机制|general|为掩盖状态、梯度或量测而加入的随机变化；在 DP 中通常有严格分布和预算。|approved|T1_TopJournal|
+|TERM-0127|随机偏移量|random offset||[]|[]|global|隐私机制|general|叠加在真实状态上的偏移/掩码，用于隐藏初值，并通过算法设计消除其对最终结果的影响。|approved|T1_TopJournal|
+|TERM-0128|随机扰动|random perturbation||[]|[]|global|隐私机制|general|为掩盖状态、梯度或量测而加入的随机变化；在 DP 中通常有严格分布和预算。|approved|T1_TopJournal|
 |TERM-0129|状态分解|state decomposition|SD|[]|[]|global|隐私机制|general|将智能体状态拆分为多个子状态或虚拟状态，使真实初值不直接暴露的隐私方法。|approved|T1_TopJournal|
 |TERM-0130|人工噪声|artificial noise||[]|[]|global|隐私机制|general|主动注入传输估计或编码信号中的噪声，以降低窃听者推断质量。|approved|T1_TopJournal|
 |TERM-0131|隐写术|steganography||[]|[]|global|隐私机制|general|把隐私信息或编码信息隐藏在看似正常的通信数据中的技术。|approved|T1_TopJournal|
@@ -156,18 +156,18 @@
 |TERM-0143|协方差矩阵的迹|trace of covariance matrix||[]|[]|global|指标搭配|general|协方差矩阵对角线元素之和，常用作总不确定度或融合权重优化目标。|approved|T1_TopJournal|
 |TERM-0144|估计精度|estimation accuracy||[]|[]|global|指标搭配|general|估计值接近真实状态的程度，常用 RMSE、误差协方差或 ARMSE 衡量。|approved|T1_TopJournal|
 |TERM-0145|有界性|boundedness||[]|[]|global|指标搭配|general|误差、协方差或状态在一定条件下不会发散的性质。|approved|T1_TopJournal|
-|TERM-0146|均方有界|bounded in mean square||[]|["mean-square bounded"]|global|指标搭配|general|误差二阶矩在期望意义下有界。|approved|T1_TopJournal|
-|TERM-0147|一致有界|uniformly bounded||["一致最终有界"]|[]|global|指标搭配|general|uniformly bounded 表示误差协方差或均方误差在给定条件下全程有统一上界；UUB 进一步表示经过有限时间后进入固定有界邻域。|approved|T1_TopJournal|
+|TERM-0146|均方有界|bounded in mean square||[]|[]|global|指标搭配|general|误差二阶矩在期望意义下有界。|approved|T1_TopJournal|
+|TERM-0147|一致有界|uniformly bounded||[]|[]|global|指标搭配|general|uniformly bounded 表示误差协方差或均方误差在给定条件下全程有统一上界；UUB 进一步表示经过有限时间后进入固定有界邻域。|approved|T1_TopJournal|
 |TERM-0148|收敛性|convergence||[]|[]|global|指标搭配|general|估计误差、一致性偏差或优化变量随时间趋于零/邻域的性质。|approved|T1_TopJournal|
 |TERM-0149|估计一致性|estimation consistency||[]|[]|global|指标搭配|general|滤波中指定矩阵按半正定序覆盖真实误差协方差或原定义规定的二阶矩，须注明对象。|approved|T1_TopJournal|
 |TERM-0150|蒙特卡洛仿真|Monte Carlo simulation||["蒙特卡罗仿真"]|[]|global|指标搭配|general|通过大量随机试验统计 RMSE、通信率和检测率等指标。|approved|T1_TopJournal|
-|TERM-0151|计算负担|computational burden||["计算复杂度"]|["computational complexity"]|global|指标搭配|general|算法所需计算量、存储量或运行时间。|approved|T1_TopJournal|
+|TERM-0151|计算负担|computational burden||[]|[]|global|指标搭配|general|算法所需计算量、存储量或运行时间。|approved|T1_TopJournal|
 |TERM-0152|线性矩阵不等式|linear matrix inequality|LMI|[]|[]|global|指标搭配|general|将稳定性、H∞性能或观测器增益条件写成凸优化约束的形式。|approved|T1_TopJournal|
 |TERM-0153|李雅普诺夫函数|Lyapunov function||[]|[]|global|指标搭配|general|用于证明稳定性、收敛性或有界性的能量型函数。|approved|T1_TopJournal|
 |TERM-0154|分布式卡尔曼滤波|distributed Kalman filtering|DKF|[]|[]|global|估计融合|general|以卡尔曼滤波为局部估计器并通过邻居通信、一致性或融合准则实现分布式状态估计。|approved|T1_TopJournal|
 |TERM-0155|卡尔曼一致性滤波|Kalman-consensus filter|KCF|[]|[]|global|估计融合|general|将卡尔曼更新与一致性项结合，使各节点估计或信息矩阵趋同的分布式滤波结构。|approved|T1_TopJournal|
-|TERM-0156|线性最小方差准则|linear minimum variance criterion|LMV|[]|[]|global|估计融合|general|在线性无偏估计约束下最小化估计误差方差/协方差迹的最优加权准则。|reviewed|T4_Candidate|
-|TERM-0157|状态增广|state augmentation||["增广状态方法"]|["augmented-state approach"]|global|估计融合|general|把时滞状态、有色噪声或未知参数并入增广状态向量，将原系统转化为标准状态空间模型。|approved|T1_TopJournal|
+|TERM-0156|线性最小方差准则|linear minimum variance criterion|LMV|[]|[]|global|估计融合|general|在线性无偏估计约束下最小化估计误差方差/协方差迹的最优加权准则。|approved|T1_TopJournal|
+|TERM-0157|状态增广|state augmentation||[]|[]|global|估计融合|general|把时滞状态、有色噪声或未知参数并入增广状态向量，将原系统转化为标准状态空间模型。|approved|T1_TopJournal|
 |TERM-0158|估计误差系统|estimation error system||[]|[]|global|估计融合|general|由状态方程与估计器方程相减得到的误差动态系统，是稳定性和有界性证明对象。|approved|T1_TopJournal|
 |TERM-0159|互协方差|cross-covariance||["交叉协方差"]|[]|global|估计融合|general|两个局部估计误差之间的协方差，是矩阵加权和精确序贯融合中的关键量。|approved|T1_TopJournal|
 |TERM-0160|H∞滤波|H-infinity filtering|H∞ filtering|[]|[]|global|估计融合|general|在噪声能量有界或统计特性不确定时，保证扰动到估计误差的 H∞ 增益上界的鲁棒滤波方法。|approved|T1_TopJournal|
@@ -185,7 +185,7 @@
 |TERM-0172|异步相关噪声|asynchronously correlated noises||[]|[]|global|噪声建模|general|过程噪声与量测噪声在相邻/不同时刻相关，区别于同一时刻的同步相关。|reviewed|T4_Candidate|
 |TERM-0173|估计误差协方差上界|upper bound of the estimation error covariance||[]|[]|global|指标搭配|general|递推构造的协方差矩阵上界，常通过优化其迹得到滤波增益或触发参数。|approved|T1_TopJournal|
 |TERM-0174|自适应事件触发机制|adaptive event-triggering mechanism||[]|[]|global|通信机制|general|阈值或触发参数根据误差、估计性能或网络状态在线调整的事件触发规则。|approved|T1_TopJournal|
-|TERM-0175|采样周期|sampling period||[]|["sampling interval"]|global|通信机制|general|相邻采样时刻之间的固定时间长度；离散模型常用 \(T\) 或 \(h\) 表示。|approved|T1_TopJournal|
+|TERM-0175|采样周期|sampling period||[]|[]|global|通信机制|general|相邻采样时刻之间的固定时间长度；离散模型常用 \(T\) 或 \(h\) 表示。|approved|T1_TopJournal|
 |TERM-0176|二值触发变量|binary triggering variable||[]|[]|global|通信机制|general|取 0/1 表示本时刻是否触发/传输的决策变量。|reviewed|T4_Candidate|
 |TERM-0177|触发矩阵|triggering matrix||[]|[]|global|通信机制|general|触发条件中调节误差权重、通信率和估计性能的正定矩阵。|approved|T1_TopJournal|
 |TERM-0178|随机通信协议|stochastic communication protocol||[]|[]|global|通信机制|general|按随机规则决定节点信道访问顺序的协议，可与事件触发机制进行通信率对比。|approved|T1_TopJournal|
@@ -193,17 +193,17 @@
 |TERM-0180|信干噪比|signal-to-interference-plus-noise ratio|SINR|[]|[]|global|安全估计|general|有用信号功率与干扰加噪声功率之比，用于无线信道质量、窃听概率和功率控制建模。|reviewed|T4_Candidate|
 |TERM-0181|秘密共享|secret sharing||[]|[]|global|隐私安全|general|把秘密或状态拆分为多个份额，只有达到授权数量的参与方才能恢复原始信息。|approved|T1_TopJournal|
 |TERM-0182|安全多方计算|secure multiparty computation|SMPC/MPC|[]|[]|global|隐私安全|general|多个参与方在不暴露各自私有输入的情况下协同计算约定函数的密码学框架。|approved|T1_TopJournal|
-|TERM-0183|混淆电路|garbled circuit||[]|[]|global|隐私安全|general|安全多方计算的经典实现方式之一，以加密电路形式让双方完成函数计算而不暴露输入。|reviewed|T4_Candidate|
+|TERM-0183|混淆电路|garbled circuit||[]|[]|global|隐私安全|general|安全多方计算的经典实现方式之一，以加密电路形式让双方完成函数计算而不暴露输入。|approved|T1_TopJournal|
 |TERM-0184|离散对数问题|discrete logarithm problem|DLP|[]|[]|global|密码学|general|ElGamal 等公钥密码体制安全性所依赖的困难问题。|approved|T1_TopJournal|
-|TERM-0185|椭圆曲线 ElGamal 加密|elliptic-curve ElGamal encryption||[]|[]|global|密码学|general|在椭圆曲线群上实现的 ElGamal 公钥加密/同态方案。|reviewed|T4_Candidate|
+|TERM-0185|椭圆曲线 ElGamal 加密|elliptic-curve ElGamal encryption||[]|[]|global|密码学|general|在椭圆曲线群上实现的 ElGamal 公钥加密/同态方案。|approved|T1_TopJournal|
 |TERM-0186|数字签名|digital signature||[]|[]|global|密码学|general|用于验证消息来源、完整性和抗篡改的密码学机制。|approved|T1_TopJournal|
-|TERM-0187|模运算|modular arithmetic||["模数"]|["modulus"]|global|密码学|general|Paillier/ElGamal 等体制中密文生成、编码、乘法同态和解密所依赖的整数模运算。|approved|T1_TopJournal|
+|TERM-0187|模运算|modular arithmetic||[]|[]|global|密码学|general|Paillier/ElGamal 等体制中密文生成、编码、乘法同态和解密所依赖的整数模运算。|approved|T1_TopJournal|
 |TERM-0188|量化误差|quantization error||[]|[]|global|隐私机制|general|连续数值编码、定点化或有限比特量化后产生的近似误差。|approved|T1_TopJournal|
 |TERM-0189|隐私保护平均一致性|privacy-preserving average consensus||[]|[]|global|隐私机制|general|在保护节点初值、状态或交互信息的同时实现平均值一致性的方法。|approved|T1_TopJournal|
 |TERM-0190|隐私保护分布式经济调度|privacy-preserving distributed economic dispatch||[]|[]|global|分布式优化|general|在不泄露机组成本、出力或用户数据的前提下完成电力系统经济调度。|approved|T1_TopJournal|
 |TERM-0191|分布式非凸优化|distributed nonconvex optimization||[]|[]|global|分布式优化|general|目标函数或约束不满足凸性时的多智能体/多节点协同优化问题。|approved|T1_TopJournal|
 |TERM-0192|在线分布式优化|online distributed optimization||[]|[]|global|分布式优化|general|代价函数或环境随时间变化，节点边接收信息流边更新决策的优化范式。|approved|T1_TopJournal|
-|TERM-0193|动态遗憾|dynamic regret||["动态后悔值"]|[]|global|指标搭配|general|在线优化中累计决策相对时变最优解的性能差距；中文论文也使用期望梯度遗憾等具体指标。|approved|T1_TopJournal|
+|TERM-0193|动态遗憾|dynamic regret||[]|[]|global|指标搭配|general|在线优化中累计决策相对时变最优解的性能差距；中文论文也使用期望梯度遗憾等具体指标。|approved|T1_TopJournal|
 |TERM-0194|估计误差|estimation error||[]|[]|global|估计融合|general|真值与估计值之差，正负号按原定义。|approved|T1_TopJournal|
 |TERM-0195|估计性能|estimation performance||[]|[]|global|指标搭配|general|由指定指标评价，可同时涉及精度与收敛速度。|approved|T1_TopJournal|
 |TERM-0196|系统状态|system state||[]|[]|global|系统场景|general|刻画系统演化所需的状态变量，区别于输出。|approved|T1_TopJournal|
@@ -277,7 +277,7 @@
 |TERM-0264|鲁棒性|robustness||[]|[]|global|指标搭配|general|控制系统在指定扰动或不确定性下保持规定性能的性质。征求意见稿02.0834。|approved|T1_TopJournal|
 |TERM-0265|一致可观测性|uniform observability||[]|[]|global|估计融合|general|可观测性条件对起始时刻一致成立，集体条件须另述。|approved|T1_TopJournal|
 |TERM-0266|重尾噪声|heavy-tailed noise||[]|[]|global|噪声建模|general|分布具有重尾特性的噪声，矩是否存在须依据具体分布。|approved|T1_TopJournal|
-|TERM-0267|离群值|outlier||["异常值"]|[]|global|非理想条件|general|显著偏离参考数据模式的观测值，不能直接归因为攻击。|approved|T1_TopJournal|
+|TERM-0267|离群值|outlier||[]|[]|global|非理想条件|general|显著偏离参考数据模式的观测值，不能直接归因为攻击。|approved|T1_TopJournal|
 |TERM-0268|一致估计|consistent estimation||[]|[]|global|估计融合|general|样本量增大时估计量按规定方式趋于真值，参见征求意见稿02.0466。|approved|T2_StandardDict|
 |TERM-0269|一致性|consensus||[]|[]|global|分布式优化|general|多智能体的指定状态或输出趋同，未必趋于真实状态。|approved|T1_TopJournal|
 
@@ -288,42 +288,42 @@
 |COLL-0001|降低通信负担|reduce the communication burden/load||[]|[]|global|高频搭配|abstract|描述事件触发、调度或量化机制的主要目标。|approved|T1_TopJournal|lower communication overhead 若强调协议额外开销。<br>避免中式英语 reduce communication pressure。|
 |COLL-0002|平衡通信率与估计性能|trade off communication rate against estimation performance||[]|[]|global|高频搭配|discussion|说明阈值、触发矩阵或调度参数的调节作用。|approved|T1_TopJournal|strike a balance between communication and estimation accuracy。<br>trade-off 作名词时加连字符。|
 |COLL-0003|保证估计精度|ensure/guarantee estimation accuracy||[]|[]|global|高频搭配|abstract|描述算法在降通信、丢包或攻击条件下维持精度。|approved|T1_TopJournal|preserve estimation performance 更宽泛。<br>|
-|COLL-0004|建立充分条件|establish/derive a sufficient condition||[]|["sufficient conditions are derived"]|global|高频搭配|theorem|定理中给出保证有界性、收敛性或稳定性的条件。|approved|T1_TopJournal|obtain sufficient conditions in terms of LMIs。<br>provide a theorem 不如 establish a sufficient condition 学术。|
+|COLL-0004|建立充分条件|establish/derive a sufficient condition||[]|[]|global|高频搭配|theorem|定理中给出保证有界性、收敛性或稳定性的条件。|approved|T1_TopJournal|obtain sufficient conditions in terms of LMIs。<br>provide a theorem 不如 establish a sufficient condition 学术。<br>相关表达（按对象、语法及语境另判，不作同义替换）：sufficient conditions are derived|
 |COLL-0005|估计误差协方差有界|the estimation error covariance is bounded||[]|[]|global|高频搭配|theorem|有界性定理的常见主谓搭配。|approved|T1_TopJournal|the boundedness of the estimation error covariance is guaranteed。<br>bounded 后接 above/below 时需说明上界/下界。|
-|COLL-0006|在均方意义下有界|be bounded in the mean-square sense||[]|["bounded in mean square"]|global|高频搭配|theorem|描述随机噪声下误差二阶矩有界。|approved|T1_TopJournal|mean-square boundedness is ensured。<br>不要写 in mean square meaning。|
-|COLL-0007|与现有方法比较|be compared with existing methods/algorithms||[]|["compared with existing methods"]|global|高频搭配|simulation|仿真部分说明基线算法和比较维度。|approved|T1_TopJournal|benchmark against state-of-the-art methods。<br>compare to 常含比喻；论文比较优先 compare with。|
+|COLL-0006|在均方意义下有界|be bounded in the mean-square sense||[]|[]|global|高频搭配|theorem|描述随机噪声下误差二阶矩有界。|approved|T1_TopJournal|mean-square boundedness is ensured。<br>不要写 in mean square meaning。<br>相关表达（按对象、语法及语境另判，不作同义替换）：bounded in mean square|
+|COLL-0007|与现有方法比较|be compared with existing methods/algorithms||[]|[]|global|高频搭配|simulation|仿真部分说明基线算法和比较维度。|approved|T1_TopJournal|benchmark against state-of-the-art methods。<br>compare to 常含比喻；论文比较优先 compare with。<br>相关表达（按对象、语法及语境另判，不作同义替换）：compared with existing methods|
 |COLL-0008|仿真结果表明|Simulation results show/demonstrate that ...||[]|[]|global|高频搭配|simulation|结论段或仿真段高频句式。|approved|T1_TopJournal|Numerical examples illustrate ... 更偏数值算例。<br>避免反复使用 very good 等主观口语评价。|
 |COLL-0009|验证所提算法的有效性|verify/demonstrate the effectiveness of the proposed algorithm||[]|[]|global|高频搭配|simulation|仿真或实验结论固定表达。|approved|T1_TopJournal|validate the proposed algorithm through experiments。<br>effectiveness 指有效性；efficiency 指效率，不能混用。|
 |COLL-0010|满足假设条件|satisfy the assumption(s)||["满足假设"]|[]|global|高频搭配|theorem|定理证明前说明系统噪声、可观性或初始条件假设成立。|approved|T1_TopJournal|meet the assumptions 也可。<br>assumption 是假设；hypothesis 在统计检验中为假说。|
 |COLL-0011|服从高斯分布|follow a Gaussian distribution||[]|[]|global|高频搭配|model|描述噪声或初始状态分布。|approved|T1_TopJournal|be Gaussian distributed。<br>不要写 obey Gaussian distribution。|
 |COLL-0012|相互独立且与……不相关|be mutually independent and uncorrelated with ...||[]|[]|global|高频搭配|model|说明噪声序列、初始估计和随机变量之间的统计关系。|reviewed|T4_Candidate|independent of 强调独立性；uncorrelated with 仅指不相关。<br>独立通常蕴含不相关，但不相关不蕴含独立（非高斯情形）。|
-|COLL-0013|向传输信息注入噪声|inject noise into transmitted information||["注入噪声来掩盖传输信息"]|[]|global|高频搭配|model|差分隐私或人工噪声方案的常用表达。|approved|T1_TopJournal|add noise to the shared data。<br>inject 比 add 更能体现主动注入和攻击/防护机制。|
-|COLL-0014|加密状态/量测信息|encrypt state/measurement information||["加密己方状态信息"]|[]|global|高频搭配|model|密码学防护方案的基本动宾搭配。|approved|T1_TopJournal|perform encryption on ... 较冗余。<br>|
-|COLL-0015|抵御窃听攻击|resist eavesdropping attacks||["抵御窃听"]|[]|global|高频搭配|abstract|说明加密、编码或人工噪声机制的安全目标。|approved|T1_TopJournal|prevent eavesdropping 语气过强；密码方案通常降低截获后可推断性。<br>若只使窃听者误差增大，不应声称完全杜绝窃听。|
+|COLL-0013|向传输信息注入噪声|inject noise into transmitted information||[]|[]|global|高频搭配|model|差分隐私或人工噪声方案的常用表达。|approved|T1_TopJournal|add noise to the shared data。<br>inject 比 add 更能体现主动注入和攻击/防护机制。<br>相关表达（按对象、语法及语境另判，不作同义替换）：注入噪声来掩盖传输信息|
+|COLL-0014|加密状态/量测信息|encrypt state/measurement information||[]|[]|global|高频搭配|model|密码学防护方案的基本动宾搭配。|approved|T1_TopJournal|perform encryption on ... 较冗余。<br><br>相关表达（按对象、语法及语境另判，不作同义替换）：加密己方状态信息|
+|COLL-0015|抵御窃听攻击|resist eavesdropping attacks||[]|[]|global|高频搭配|abstract|说明加密、编码或人工噪声机制的安全目标。|approved|T1_TopJournal|prevent eavesdropping 语气过强；密码方案通常降低截获后可推断性。<br>若只使窃听者误差增大，不应声称完全杜绝窃听。<br>相关表达（按对象、语法及语境另判，不作同义替换）：抵御窃听|
 |COLL-0016|融合局部估计|fuse local estimates||[]|[]|global|高频搭配|model|CI、矩阵加权或序贯融合算法的核心动作。|approved|T1_TopJournal|combine local estimates via CI。<br>fuse 是融合；merge 更偏数据/文件合并。|
-|COLL-0017|采用协方差交叉融合技术|employ/adopt the covariance intersection fusion technique||["采用协方差交叉融合算法"]|[]|global|高频搭配|model|说明未知互协方差时的融合方法选择。|approved|T1_TopJournal|use CI fusion to ...<br>|
+|COLL-0017|采用协方差交叉融合技术|employ/adopt the covariance intersection fusion technique||[]|[]|global|高频搭配|model|说明未知互协方差时的融合方法选择。|approved|T1_TopJournal|use CI fusion to ...<br><br>相关表达（按对象、语法及语境另判，不作同义替换）：采用协方差交叉融合算法|
 |COLL-0018|处理随机时延和丢包|cope with/handle random delays and packet dropouts||[]|[]|global|高频搭配|intro|非理想网络估计问题的常用表达。|approved|T1_TopJournal|compensate for delays and losses 强调补偿。<br>处理时延可用 compensate for，不只是 solve。|
 |COLL-0019|降低触发次数|reduce the number of triggering events||["减少触发次数"]|[]|global|高频搭配|simulation|事件触发机制的直接效果表述。|approved|T1_TopJournal|reduce triggering frequency。<br>trigger frequency 与 communication rate 需按定义选择。|
 |COLL-0020|在攻击下维持估计性能|maintain estimation performance under attacks||[]|[]|global|高频搭配|discussion|安全/弹性估计论文的问题目标。|reviewed|T4_Candidate|ensure acceptable estimation accuracy in the presence of attacks。<br>under attack 与 in the presence of attacks 均可，后者更书面。|
-|COLL-0021|研究…问题|we study||[]|["we study the problem of [X]"]|global|高频搭配|abstract|用于表达“研究…问题”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|摘要首句用名词短语指明估计对象与信息约束。|
-|COLL-0022|提出…|we propose||[]|["we propose [X] by designing [Y]"]|global|高频搭配|abstract|用于表达“提出…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|区分所提方法与实现该方法的具体设计。|
-|COLL-0023|设计并开发…|we develop||[]|["we develop [X] using [Y]"]|global|高频搭配|abstract|用于表达“设计并开发…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|明确所构造的估计器及其依赖的聚合方法。|
-|COLL-0024|推导…|we derive||[]|["we derive formulas for [X]"]|global|高频搭配|abstract|用于表达“推导…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|用于给出显式表达式，只有数值结果时不用 derive。|
-|COLL-0025|表明…|we show that||[]|["we show that [X] achieves [Y]"]|global|高频搭配|abstract|用于表达“表明…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|给出成立条件和已证明的性质，仿真观察另述。|
+|COLL-0021|研究…问题|we study||[]|[]|global|高频搭配|abstract|用于表达“研究…问题”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|摘要首句用名词短语指明估计对象与信息约束。<br>相关表达（按对象、语法及语境另判，不作同义替换）：we study the problem of [X]|
+|COLL-0022|提出…|we propose||[]|[]|global|高频搭配|abstract|用于表达“提出…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|区分所提方法与实现该方法的具体设计。<br>相关表达（按对象、语法及语境另判，不作同义替换）：we propose [X] by designing [Y]|
+|COLL-0023|设计并开发…|we develop||[]|[]|global|高频搭配|abstract|用于表达“设计并开发…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|明确所构造的估计器及其依赖的聚合方法。<br>相关表达（按对象、语法及语境另判，不作同义替换）：we develop [X] using [Y]|
+|COLL-0024|推导…|we derive||[]|[]|global|高频搭配|abstract|用于表达“推导…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|用于给出显式表达式，只有数值结果时不用 derive。<br>相关表达（按对象、语法及语境另判，不作同义替换）：we derive formulas for [X]|
+|COLL-0025|表明…|we show that||[]|[]|global|高频搭配|abstract|用于表达“表明…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|给出成立条件和已证明的性质，仿真观察另述。<br>相关表达（按对象、语法及语境另判，不作同义替换）：we show that [X] achieves [Y]|
 |COLL-0026|保护…的隐私|protect the privacy of||[]|[]|global|高频搭配|abstract|用于表达“保护…的隐私”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
-|COLL-0027|本文旨在解决…|this paper addresses||[]|["this paper addresses [X] in [Y]"]|global|高频搭配|abstract|用于表达“本文旨在解决…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|先指出具体问题，再限定系统类型。|
+|COLL-0027|本文旨在解决…|this paper addresses||[]|[]|global|高频搭配|abstract|用于表达“本文旨在解决…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|先指出具体问题，再限定系统类型。<br>相关表达（按对象、语法及语境另判，不作同义替换）：this paper addresses [X] in [Y]|
 |COLL-0028|提出…以…|is proposed to||[]|[]|global|高频搭配|abstract|用于表达“提出…以…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
-|COLL-0029|考察…|we investigate||[]|["we investigate how [X] affects [Y]"]|global|高频搭配|abstract|用于表达“考察…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|明确自变量和指标，勿把相关性写成因果性。|
-|COLL-0030|给出…|we present||[]|["we present the proofs of [X]"]|global|高频搭配|abstract|用于表达“给出…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|在章节导语中点明待证的结论。|
-|COLL-0031|广泛用于…|widely used||[]|["[X] is widely used for [Y]"]|global|高频搭配|intro|用于表达“广泛用于…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|说明用途并列举代表性来源。|
-|COLL-0032|引起…关注|have attracted||[]|["[X] have attracted attention because [Y]"]|global|高频搭配|intro|用于表达“引起…关注”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|主语用复数，说明关注原因并给出文献。|
-|COLL-0033|已有文献中|in the literature||[]|["[X] has been investigated in the literature"]|global|高频搭配|intro|用于表达“已有文献中”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|紧接具体研究和适用条件。|
-|COLL-0034|受…启发|motivated by||[]|["motivated by [X], we consider [Y]"]|global|高频搭配|intro|用于表达“受…启发”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|明确已有结果与当前问题之间的联系。|
+|COLL-0029|考察…|we investigate||[]|[]|global|高频搭配|abstract|用于表达“考察…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|明确自变量和指标，勿把相关性写成因果性。<br>相关表达（按对象、语法及语境另判，不作同义替换）：we investigate how [X] affects [Y]|
+|COLL-0030|给出…|we present||[]|[]|global|高频搭配|abstract|用于表达“给出…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|在章节导语中点明待证的结论。<br>相关表达（按对象、语法及语境另判，不作同义替换）：we present the proofs of [X]|
+|COLL-0031|广泛用于…|widely used||[]|[]|global|高频搭配|intro|用于表达“广泛用于…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|说明用途并列举代表性来源。<br>相关表达（按对象、语法及语境另判，不作同义替换）：[X] is widely used for [Y]|
+|COLL-0032|引起…关注|have attracted||[]|[]|global|高频搭配|intro|用于表达“引起…关注”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|主语用复数，说明关注原因并给出文献。<br>相关表达（按对象、语法及语境另判，不作同义替换）：[X] have attracted attention because [Y]|
+|COLL-0033|已有文献中|in the literature||[]|[]|global|高频搭配|intro|用于表达“已有文献中”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|紧接具体研究和适用条件。<br>相关表达（按对象、语法及语境另判，不作同义替换）：[X] has been investigated in the literature|
+|COLL-0034|受…启发|motivated by||[]|[]|global|高频搭配|intro|用于表达“受…启发”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|明确已有结果与当前问题之间的联系。<br>相关表达（按对象、语法及语境另判，不作同义替换）：motivated by [X], we consider [Y]|
 |COLL-0035|与…不同|in contrast to||[]|[]|global|高频搭配|intro|用于表达“与…不同”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
-|COLL-0036|在实践中|in practice||[]|["in practice, [X] is unavailable to [Y]"]|global|高频搭配|intro|用于表达“在实践中”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|指出信息在哪个节点不可得。|
+|COLL-0036|在实践中|in practice||[]|[]|global|高频搭配|intro|用于表达“在实践中”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|指出信息在哪个节点不可得。<br>相关表达（按对象、语法及语境另判，不作同义替换）：in practice, [X] is unavailable to [Y]|
 |COLL-0037|易受…影响|vulnerable to||[]|[]|global|高频搭配|intro|用于表达“易受…影响”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
-|COLL-0038|现有方法|existing methods||[]|["existing methods rely on [X]"]|global|高频搭配|intro|用于表达“现有方法”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|限定文献范围并标明共同假设。|
-|COLL-0039|为克服…|to overcome||[]|["to overcome [X], we design [Y]"]|global|高频搭配|intro|用于表达“为克服…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|写明设计要解决的具体限制。|
+|COLL-0038|现有方法|existing methods||[]|[]|global|高频搭配|intro|用于表达“现有方法”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|限定文献范围并标明共同假设。<br>相关表达（按对象、语法及语境另判，不作同义替换）：existing methods rely on [X]|
+|COLL-0039|为克服…|to overcome||[]|[]|global|高频搭配|intro|用于表达“为克服…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|写明设计要解决的具体限制。<br>相关表达（按对象、语法及语境另判，不作同义替换）：to overcome [X], we design [Y]|
 |COLL-0040|主要贡献|main contributions||[]|[]|global|高频搭配|intro|用于表达“主要贡献”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
 |COLL-0041|已有研究涉及…|has been studied||[]|[]|global|高频搭配|intro|用于表达“已有研究涉及…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
 |COLL-0042|独立于…|independent of||[]|[]|global|高频搭配|model|用于表达“独立于…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
@@ -335,7 +335,7 @@
 |COLL-0048|由…给出|is given by||[]|[]|global|高频搭配|model|用于表达“由…给出”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
 |COLL-0049|零均值高斯|zero-mean Gaussian||[]|[]|global|高频搭配|model|用于表达“零均值高斯”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
 |COLL-0050|分别记为…|are denoted by …, respectively||[]|[]|global|高频搭配|model|用于表达“分别记为…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
-|COLL-0051|为简便起见|for simplicity||[]|["for simplicity, let [X] denote [Y]"]|global|高频搭配|model|用于表达“为简便起见”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|仅用于记号简化，改变模型时须另列假设。|
+|COLL-0051|为简便起见|for simplicity||[]|[]|global|高频搭配|model|用于表达“为简便起见”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|仅用于记号简化，改变模型时须另列假设。<br>相关表达（按对象、语法及语境另判，不作同义替换）：for simplicity, let [X] denote [Y]|
 |COLL-0052|…的目标|the objective of||[]|[]|global|高频搭配|model|用于表达“…的目标”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
 |COLL-0053|定义…|we define||[]|[]|global|高频搭配|model|用于表达“定义…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
 |COLL-0054|估计系统状态|estimate the system state||[]|[]|global|高频搭配|model|用于表达“估计系统状态”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
@@ -343,7 +343,7 @@
 |COLL-0056|有界|is bounded||[]|[]|global|高频搭配|theorem|用于表达“有界”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
 |COLL-0057|保持一致有界|remains uniformly bounded||[]|[]|global|高频搭配|theorem|用于表达“保持一致有界”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
 |COLL-0058|收敛到…|converges to||[]|[]|global|高频搭配|theorem|用于表达“收敛到…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
-|COLL-0059|存在…使得…|there exist||[]|["there exist positive constants [X] such that [Y]"]|global|高频搭配|theorem|用于表达“存在…使得…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|注明常数是否独立于时间和初始条件。|
+|COLL-0059|存在…使得…|there exist||[]|[]|global|高频搭配|theorem|用于表达“存在…使得…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|注明常数是否独立于时间和初始条件。<br>相关表达（按对象、语法及语境另判，不作同义替换）：there exist positive constants [X] such that [Y]|
 |COLL-0060|正定|is positive definite||[]|[]|global|高频搭配|theorem|用于表达“正定”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
 |COLL-0061|等价于…|is equivalent to||[]|[]|global|高频搭配|theorem|用于表达“等价于…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
 |COLL-0062|…的一个上界|an upper bound on||[]|[]|global|高频搭配|theorem|用于表达“…的一个上界”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
@@ -352,37 +352,37 @@
 |COLL-0065|保证…|ensures that||[]|[]|global|高频搭配|theorem|用于表达“保证…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
 |COLL-0066|下述定理|the following theorem||[]|[]|global|高频搭配|theorem|用于表达“下述定理”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
 |COLL-0067|下述引理|the following lemma||[]|[]|global|高频搭配|theorem|用于表达“下述引理”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
-|COLL-0068|得到…|we obtain||[]|["we obtain [X] by applying [Y]"]|global|高频搭配|proof|用于表达“得到…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|写明推导所用引理和前提。|
-|COLL-0069|通过取…|by taking||[]|["by taking expectations of [X]"]|global|高频搭配|proof|用于表达“通过取…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|注明条件信息集，先核对可积性。|
+|COLL-0068|得到…|we obtain||[]|[]|global|高频搭配|proof|用于表达“得到…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|写明推导所用引理和前提。<br>相关表达（按对象、语法及语境另判，不作同义替换）：we obtain [X] by applying [Y]|
+|COLL-0069|通过取…|by taking||[]|[]|global|高频搭配|proof|用于表达“通过取…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|注明条件信息集，先核对可积性。<br>相关表达（按对象、语法及语境另判，不作同义替换）：by taking expectations of [X]|
 |COLL-0070|由此推出…|this implies that||[]|[]|global|高频搭配|proof|用于表达“由此推出…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
 |COLL-0071|可据此断定…|we conclude that||[]|[]|global|高频搭配|proof|用于表达“可据此断定…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
 |COLL-0072|…的证明|the proof of||[]|[]|global|高频搭配|proof|用于表达“…的证明”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
 |COLL-0073|为证明…|to prove that||[]|[]|global|高频搭配|proof|用于表达“为证明…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
 |COLL-0074|由…得到|is obtained by||[]|[]|global|高频搭配|proof|用于表达“由…得到”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
-|COLL-0075|在此情形下|in this case||[]|["in this case, [X] reduces to [Y]"]|global|高频搭配|proof|用于表达“在此情形下”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|指明退化条件及其对应的特例。|
-|COLL-0076|可求得…|can be obtained||[]|["[X] can be obtained from [Y]"]|global|高频搭配|proof|用于表达“可求得…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|交代代入或消元所用的关系。|
+|COLL-0075|在此情形下|in this case||[]|[]|global|高频搭配|proof|用于表达“在此情形下”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|指明退化条件及其对应的特例。<br>相关表达（按对象、语法及语境另判，不作同义替换）：in this case, [X] reduces to [Y]|
+|COLL-0076|可求得…|can be obtained||[]|[]|global|高频搭配|proof|用于表达“可求得…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|交代代入或消元所用的关系。<br>相关表达（按对象、语法及语境另判，不作同义替换）：[X] can be obtained from [Y]|
 |COLL-0077|证明…|we prove that||[]|[]|global|高频搭配|proof|用于表达“证明…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
-|COLL-0078|如…所示|as shown in||[]|["as shown in Fig. [X], [Y] decreases"]|global|高频搭配|simulation|用于表达“如…所示”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|图号后给出可观察趋势，并注明比较区间。|
-|COLL-0079|列于…|are shown in||[]|["the results of [X] are shown in Fig. [Y]"]|global|高频搭配|simulation|用于表达“列于…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|复数主语指多组结果，单一曲线用 is shown。|
+|COLL-0078|如…所示|as shown in||[]|[]|global|高频搭配|simulation|用于表达“如…所示”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|图号后给出可观察趋势，并注明比较区间。<br>相关表达（按对象、语法及语境另判，不作同义替换）：as shown in Fig. [X], [Y] decreases|
+|COLL-0079|列于…|are shown in||[]|[]|global|高频搭配|simulation|用于表达“列于…”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|复数主语指多组结果，单一曲线用 is shown。<br>相关表达（按对象、语法及语境另判，不作同义替换）：the results of [X] are shown in Fig. [Y]|
 |COLL-0080|蒙特卡洛仿真试验|Monte Carlo simulations||[]|[]|global|高频搭配|simulation|用于表达“蒙特卡洛仿真试验”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
 |COLL-0081|数值仿真|numerical simulations||[]|[]|global|高频搭配|simulation|用于表达“数值仿真”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
-|COLL-0082|与…相比|compared with||[]|["compared with [X], [Y] requires fewer transmissions"]|global|高频搭配|simulation|用于表达“与…相比”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|保证主语和比较对象同类，并统一统计时域。|
-|COLL-0083|就…而言|in terms of||[]|["evaluate [X] in terms of [Y]"]|global|高频搭配|simulation|用于表达“就…而言”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|给出指标定义与统计口径。|
+|COLL-0082|与…相比|compared with||[]|[]|global|高频搭配|simulation|用于表达“与…相比”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|保证主语和比较对象同类，并统一统计时域。<br>相关表达（按对象、语法及语境另判，不作同义替换）：compared with [X], [Y] requires fewer transmissions|
+|COLL-0083|就…而言|in terms of||[]|[]|global|高频搭配|simulation|用于表达“就…而言”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|给出指标定义与统计口径。<br>相关表达（按对象、语法及语境另判，不作同义替换）：evaluate [X] in terms of [Y]|
 |COLL-0084|…的影响|the impact of||[]|[]|global|高频搭配|simulation|用于表达“…的影响”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
 |COLL-0085|仿真算例|simulation example||[]|[]|global|高频搭配|simulation|用于表达“仿真算例”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
-|COLL-0086|所提…的性能|performance of the proposed||[]|["evaluate the performance of the proposed estimator"]|global|高频搭配|simulation|用于表达“所提…的性能”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|说明基线、误差指标和通信条件。|
+|COLL-0086|所提…的性能|performance of the proposed||[]|[]|global|高频搭配|simulation|用于表达“所提…的性能”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|说明基线、误差指标和通信条件。<br>相关表达（按对象、语法及语境另判，不作同义替换）：evaluate the performance of the proposed estimator|
 |COLL-0087|在没有…时|in the absence of||[]|[]|global|高频搭配|simulation|用于表达“在没有…时”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
 |COLL-0088|数值算例|numerical examples||[]|[]|global|高频搭配|simulation|用于表达“数值算例”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
 |COLL-0089|以…为代价|at the cost of||[]|[]|global|高频搭配|discussion|用于表达“以…为代价”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
-|COLL-0090|后续研究|future work||[]|["future work will focus on [X]"]|global|高频搭配|discussion|用于表达“后续研究”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|仅用于尚未完成的具体问题。|
-|COLL-0091|另一方面|on the other hand||[]|["on the other hand, [X] increases"]|global|高频搭配|discussion|用于表达“另一方面”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|与前句形成明确对照，避免孤立使用。|
-|COLL-0092|相比之下|in contrast||[]|["in contrast, [X] requires no [Y]"]|global|高频搭配|discussion|用于表达“相比之下”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|对照前述方法，明确省去的条件。|
+|COLL-0090|后续研究|future work||[]|[]|global|高频搭配|discussion|用于表达“后续研究”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|仅用于尚未完成的具体问题。<br>相关表达（按对象、语法及语境另判，不作同义替换）：future work will focus on [X]|
+|COLL-0091|另一方面|on the other hand||[]|[]|global|高频搭配|discussion|用于表达“另一方面”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|与前句形成明确对照，避免孤立使用。<br>相关表达（按对象、语法及语境另判，不作同义替换）：on the other hand, [X] increases|
+|COLL-0092|相比之下|in contrast||[]|[]|global|高频搭配|discussion|用于表达“相比之下”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|对照前述方法，明确省去的条件。<br>相关表达（按对象、语法及语境另判，不作同义替换）：in contrast, [X] requires no [Y]|
 |COLL-0093|计算复杂度|computational complexity||[]|[]|global|高频搭配|discussion|用于表达“计算复杂度”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
-|COLL-0094|特别地|in particular||[]|["in particular, [X] reduces to [Y] when [Z]"]|global|高频搭配|discussion|用于表达“特别地”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|标出一般结论的特例及成立条件。|
-|COLL-0095|因此|as a result||[]|["as a result, [X] is bounded by [Y]"]|global|高频搭配|discussion|用于表达“因此”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|紧接足以推出该界的条件或不等式。|
+|COLL-0094|特别地|in particular||[]|[]|global|高频搭配|discussion|用于表达“特别地”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|标出一般结论的特例及成立条件。<br>相关表达（按对象、语法及语境另判，不作同义替换）：in particular, [X] reduces to [Y] when [Z]|
+|COLL-0095|因此|as a result||[]|[]|global|高频搭配|discussion|用于表达“因此”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|紧接足以推出该界的条件或不等式。<br>相关表达（按对象、语法及语境另判，不作同义替换）：as a result, [X] is bounded by [Y]|
 |COLL-0096|…与…之间的权衡|trade-off between||[]|[]|global|高频搭配|discussion|用于表达“…与…之间的权衡”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
 |COLL-0097|在实际应用中|in practical applications||[]|[]|global|高频搭配|discussion|用于表达“在实际应用中”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|同篇论文全文统一。按原文保留对象、假设与量词。|
-|COLL-0098|受…困扰|suffer from||[]|["[X] may suffer from [Y]"]|global|高频搭配|discussion|用于表达“受…困扰”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|说明具体限制及其发生条件。|
+|COLL-0098|受…困扰|suffer from||[]|[]|global|高频搭配|discussion|用于表达“受…困扰”。按所接对象补全动词宾语或相关条件。|approved|T1_TopJournal|说明具体限制及其发生条件。<br>相关表达（按对象、语法及语境另判，不作同义替换）：[X] may suffer from [Y]|
 
 ## 七大语步句式库
 
@@ -564,4 +564,5 @@
 |DIS-0015|["TERM-0265", "TERM-0166"]|一致可观测性 集体一致均匀可观性|前者强调对起始时刻一致，后者还需明确联合量测集合。|global|
 |DIS-0016|["TERM-0197", "TERM-0203", "TERM-0147", "TERM-0148"]|上界 下界 一致有界 收敛性|界的存在不能推出极限存在。|global|
 |DIS-0017|["TERM-0221", "TERM-0188", "TERM-0163"]|量化 量化误差 量化通信|区分映射、误差与通信机制。|global|
+|DIS-0018|["TERM-0187"]|模数与模运算|模数 modulus 是取模所用的数，模运算 modular arithmetic 涉及运算，取模操作可写 modulo operation。|global|
 

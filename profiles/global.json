@@ -1,11 +1,11 @@
 {
-  "scopes": [
-    "global"
-  ],
   "language": "both",
-  "guide": "中英术语同义，保留假设与结论强度。",
+  "guide": "按定义区分过程、结果与估计器。",
   "preferred": [
     "分布式状态估计",
     "事件触发"
+  ],
+  "scopes": [
+    "global"
   ]
 }

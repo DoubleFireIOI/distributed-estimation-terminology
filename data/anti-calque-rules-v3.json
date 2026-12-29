@@ -514,19 +514,6 @@
       "project_scope": "global"
     },
     {
-      "concept_id": "TERM-0008",
-      "zh_preferred": "邻居节点",
-      "en_preferred": "neighboring node(s)",
-      "abbr": "",
-      "zh_admitted": [
-        "邻域节点"
-      ],
-      "en_admitted": [
-        "neighbor node(s)"
-      ],
-      "project_scope": "global"
-    },
-    {
       "concept_id": "TERM-0012",
       "zh_preferred": "分布式状态估计",
       "en_preferred": "distributed state estimation",
@@ -541,17 +528,6 @@
       "en_preferred": "fusion center",
       "abbr": "FC",
       "zh_admitted": [],
-      "en_admitted": [],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0017",
-      "zh_preferred": "局部估计",
-      "en_preferred": "local estimate(s)",
-      "abbr": "",
-      "zh_admitted": [
-        "本地估计"
-      ],
       "en_admitted": [],
       "project_scope": "global"
     },
@@ -583,25 +559,12 @@
       "project_scope": "global"
     },
     {
-      "concept_id": "TERM-0029",
-      "zh_preferred": "一致性滤波",
-      "en_preferred": "consensus filter(ing)",
-      "abbr": "",
-      "zh_admitted": [
-        "共识滤波"
-      ],
-      "en_admitted": [],
-      "project_scope": "global"
-    },
-    {
       "concept_id": "TERM-0031",
       "zh_preferred": "卡尔曼滤波",
       "en_preferred": "Kalman filtering",
       "abbr": "KF",
       "zh_admitted": [],
-      "en_admitted": [
-        "Kalman filter"
-      ],
+      "en_admitted": [],
       "project_scope": "global"
     },
     {
@@ -610,9 +573,7 @@
       "en_preferred": "extended Kalman filtering",
       "abbr": "EKF",
       "zh_admitted": [],
-      "en_admitted": [
-        "extended Kalman filter"
-      ],
+      "en_admitted": [],
       "project_scope": "global"
     },
     {
@@ -621,9 +582,7 @@
       "en_preferred": "unscented Kalman filtering",
       "abbr": "UKF",
       "zh_admitted": [],
-      "en_admitted": [
-        "unscented Kalman filter"
-      ],
+      "en_admitted": [],
       "project_scope": "global"
     },
     {
@@ -632,9 +591,7 @@
       "en_preferred": "cubature Kalman filtering",
       "abbr": "CKF",
       "zh_admitted": [],
-      "en_admitted": [
-        "cubature Kalman filter"
-      ],
+      "en_admitted": [],
       "project_scope": "global"
     },
     {
@@ -674,63 +631,6 @@
       "project_scope": "global"
     },
     {
-      "concept_id": "TERM-0049",
-      "zh_preferred": "触发时刻",
-      "en_preferred": "triggering instant(s)",
-      "abbr": "",
-      "zh_admitted": [],
-      "en_admitted": [
-        "triggering time(s)"
-      ],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0051",
-      "zh_preferred": "触发间隔",
-      "en_preferred": "inter-event time",
-      "abbr": "",
-      "zh_admitted": [],
-      "en_admitted": [
-        "inter-event interval"
-      ],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0055",
-      "zh_preferred": "触发次数",
-      "en_preferred": "number of triggering events",
-      "abbr": "",
-      "zh_admitted": [],
-      "en_admitted": [
-        "triggering count"
-      ],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0056",
-      "zh_preferred": "通信负担",
-      "en_preferred": "communication burden",
-      "abbr": "",
-      "zh_admitted": [
-        "通信负载"
-      ],
-      "en_admitted": [
-        "communication load"
-      ],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0057",
-      "zh_preferred": "带宽受限",
-      "en_preferred": "bandwidth-limited",
-      "abbr": "",
-      "zh_admitted": [],
-      "en_admitted": [
-        "bandwidth-constrained"
-      ],
-      "project_scope": "global"
-    },
-    {
       "concept_id": "TERM-0058",
       "zh_preferred": "轮询通信协议",
       "en_preferred": "Round-Robin protocol",
@@ -747,134 +647,6 @@
       "zh_admitted": [
         "网络诱导延迟"
       ],
-      "en_admitted": [
-        "network-induced delays"
-      ],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0061",
-      "zh_preferred": "随机时延",
-      "en_preferred": "random delay(s)",
-      "abbr": "",
-      "zh_admitted": [],
-      "en_admitted": [
-        "stochastic delay(s)"
-      ],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0063",
-      "zh_preferred": "量测时延",
-      "en_preferred": "measurement delay(s)",
-      "abbr": "",
-      "zh_admitted": [
-        "量测滞后"
-      ],
-      "en_admitted": [
-        "delayed measurements",
-        "measurement delays"
-      ],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0065",
-      "zh_preferred": "数据丢包",
-      "en_preferred": "packet dropout(s)",
-      "abbr": "",
-      "zh_admitted": [
-        "数据包丢失"
-      ],
-      "en_admitted": [
-        "packet loss"
-      ],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0067",
-      "zh_preferred": "量测缺失",
-      "en_preferred": "missing measurements",
-      "abbr": "",
-      "zh_admitted": [
-        "丢失观测"
-      ],
-      "en_admitted": [],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0069",
-      "zh_preferred": "衰减量测",
-      "en_preferred": "fading measurements",
-      "abbr": "",
-      "zh_admitted": [
-        "衰减观测"
-      ],
-      "en_admitted": [],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0070",
-      "zh_preferred": "衰减观测率",
-      "en_preferred": "fading measurement rate(s)",
-      "abbr": "",
-      "zh_admitted": [
-        "衰减量测率"
-      ],
-      "en_admitted": [],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0075",
-      "zh_preferred": "量测噪声",
-      "en_preferred": "measurement noise",
-      "abbr": "",
-      "zh_admitted": [
-        "观测噪声"
-      ],
-      "en_admitted": [],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0079",
-      "zh_preferred": "自相关噪声",
-      "en_preferred": "autocorrelated noises",
-      "abbr": "",
-      "zh_admitted": [],
-      "en_admitted": [
-        "autocorrelated noise"
-      ],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0086",
-      "zh_preferred": "网络攻击",
-      "en_preferred": "cyber attack(s)",
-      "abbr": "",
-      "zh_admitted": [],
-      "en_admitted": [
-        "cyber-attacks"
-      ],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0087",
-      "zh_preferred": "拒绝服务攻击",
-      "en_preferred": "denial-of-service attack",
-      "abbr": "",
-      "zh_admitted": [],
-      "en_admitted": [
-        "DoS attack"
-      ],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0088",
-      "zh_preferred": "干扰攻击",
-      "en_preferred": "jamming attack(s)",
-      "abbr": "",
-      "zh_admitted": [
-        "阻塞干扰"
-      ],
       "en_admitted": [],
       "project_scope": "global"
     },
@@ -888,30 +660,6 @@
       "project_scope": "global"
     },
     {
-      "concept_id": "TERM-0092",
-      "zh_preferred": "隐蔽攻击",
-      "en_preferred": "stealthy attack(s)",
-      "abbr": "",
-      "zh_admitted": [
-        "隐秘攻击"
-      ],
-      "en_admitted": [],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0095",
-      "zh_preferred": "合谋攻击",
-      "en_preferred": "collusion attack(s)",
-      "abbr": "",
-      "zh_admitted": [
-        "共谋推断"
-      ],
-      "en_admitted": [
-        "colluding inference"
-      ],
-      "project_scope": "global"
-    },
-    {
       "concept_id": "TERM-0097",
       "zh_preferred": "弹性估计",
       "en_preferred": "resilient estimation",
@@ -920,54 +668,6 @@
         "韧性估计"
       ],
       "en_admitted": [],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0099",
-      "zh_preferred": "攻击估计",
-      "en_preferred": "attack estimation",
-      "abbr": "",
-      "zh_admitted": [
-        "攻击重构"
-      ],
-      "en_admitted": [
-        "attack reconstruction"
-      ],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0102",
-      "zh_preferred": "误报率",
-      "en_preferred": "false alarm rate",
-      "abbr": "",
-      "zh_admitted": [
-        "虚警率"
-      ],
-      "en_admitted": [
-        "false positive rate"
-      ],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0103",
-      "zh_preferred": "漏检率",
-      "en_preferred": "missed detection rate",
-      "abbr": "",
-      "zh_admitted": [],
-      "en_admitted": [
-        "false negative rate"
-      ],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0106",
-      "zh_preferred": "隐私泄露",
-      "en_preferred": "privacy leakage",
-      "abbr": "",
-      "zh_admitted": [],
-      "en_admitted": [
-        "privacy disclosure"
-      ],
       "project_scope": "global"
     },
     {
@@ -995,9 +695,7 @@
       "zh_preferred": "部分同态加密",
       "en_preferred": "partially homomorphic encryption",
       "abbr": "PHE",
-      "zh_admitted": [
-        "半同态加密（控制文献用法）"
-      ],
+      "zh_admitted": [],
       "en_admitted": [],
       "project_scope": "global"
     },
@@ -1011,28 +709,6 @@
       "project_scope": "global"
     },
     {
-      "concept_id": "TERM-0112",
-      "zh_preferred": "乘法同态",
-      "en_preferred": "multiplicative homomorphism",
-      "abbr": "",
-      "zh_admitted": [],
-      "en_admitted": [
-        "multiplicative homomorphic"
-      ],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0114",
-      "zh_preferred": "ElGamal 加密体制",
-      "en_preferred": "ElGamal cryptosystem",
-      "abbr": "",
-      "zh_admitted": [],
-      "en_admitted": [
-        "ElGamal encryption scheme"
-      ],
-      "project_scope": "global"
-    },
-    {
       "concept_id": "TERM-0115",
       "zh_preferred": "公钥",
       "en_preferred": "public key",
@@ -1041,19 +717,6 @@
         "公开密钥"
       ],
       "en_admitted": [],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0116",
-      "zh_preferred": "私钥",
-      "en_preferred": "private key",
-      "abbr": "",
-      "zh_admitted": [
-        "解密密钥"
-      ],
-      "en_admitted": [
-        "decryption key"
-      ],
       "project_scope": "global"
     },
     {
@@ -1072,32 +735,6 @@
       "abbr": "ε (epsilon)",
       "zh_admitted": [],
       "en_admitted": [],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0127",
-      "zh_preferred": "随机偏移量",
-      "en_preferred": "random offset",
-      "abbr": "",
-      "zh_admitted": [
-        "伪随机偏移"
-      ],
-      "en_admitted": [
-        "pseudo-random offset"
-      ],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0128",
-      "zh_preferred": "随机扰动",
-      "en_preferred": "random perturbation",
-      "abbr": "",
-      "zh_admitted": [
-        "噪声注入"
-      ],
-      "en_admitted": [
-        "noise injection"
-      ],
       "project_scope": "global"
     },
     {
@@ -1157,28 +794,6 @@
       "project_scope": "global"
     },
     {
-      "concept_id": "TERM-0146",
-      "zh_preferred": "均方有界",
-      "en_preferred": "bounded in mean square",
-      "abbr": "",
-      "zh_admitted": [],
-      "en_admitted": [
-        "mean-square bounded"
-      ],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0147",
-      "zh_preferred": "一致有界",
-      "en_preferred": "uniformly bounded",
-      "abbr": "",
-      "zh_admitted": [
-        "一致最终有界"
-      ],
-      "en_admitted": [],
-      "project_scope": "global"
-    },
-    {
       "concept_id": "TERM-0150",
       "zh_preferred": "蒙特卡洛仿真",
       "en_preferred": "Monte Carlo simulation",
@@ -1187,19 +802,6 @@
         "蒙特卡罗仿真"
       ],
       "en_admitted": [],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0151",
-      "zh_preferred": "计算负担",
-      "en_preferred": "computational burden",
-      "abbr": "",
-      "zh_admitted": [
-        "计算复杂度"
-      ],
-      "en_admitted": [
-        "computational complexity"
-      ],
       "project_scope": "global"
     },
     {
@@ -1239,19 +841,6 @@
       "project_scope": "global"
     },
     {
-      "concept_id": "TERM-0157",
-      "zh_preferred": "状态增广",
-      "en_preferred": "state augmentation",
-      "abbr": "",
-      "zh_admitted": [
-        "增广状态方法"
-      ],
-      "en_admitted": [
-        "augmented-state approach"
-      ],
-      "project_scope": "global"
-    },
-    {
       "concept_id": "TERM-0159",
       "zh_preferred": "互协方差",
       "en_preferred": "cross-covariance",
@@ -1278,17 +867,6 @@
       "abbr": "MHE",
       "zh_admitted": [],
       "en_admitted": [],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0175",
-      "zh_preferred": "采样周期",
-      "en_preferred": "sampling period",
-      "abbr": "",
-      "zh_admitted": [],
-      "en_admitted": [
-        "sampling interval"
-      ],
       "project_scope": "global"
     },
     {
@@ -1319,46 +897,11 @@
       "project_scope": "global"
     },
     {
-      "concept_id": "TERM-0187",
-      "zh_preferred": "模运算",
-      "en_preferred": "modular arithmetic",
-      "abbr": "",
-      "zh_admitted": [
-        "模数"
-      ],
-      "en_admitted": [
-        "modulus"
-      ],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0193",
-      "zh_preferred": "动态遗憾",
-      "en_preferred": "dynamic regret",
-      "abbr": "",
-      "zh_admitted": [
-        "动态后悔值"
-      ],
-      "en_admitted": [],
-      "project_scope": "global"
-    },
-    {
       "concept_id": "TERM-0213",
       "zh_preferred": "最小均方误差",
       "en_preferred": "minimum mean square error",
       "abbr": "MMSE",
       "zh_admitted": [],
-      "en_admitted": [],
-      "project_scope": "global"
-    },
-    {
-      "concept_id": "TERM-0267",
-      "zh_preferred": "离群值",
-      "en_preferred": "outlier",
-      "abbr": "",
-      "zh_admitted": [
-        "异常值"
-      ],
       "en_admitted": [],
       "project_scope": "global"
     }
